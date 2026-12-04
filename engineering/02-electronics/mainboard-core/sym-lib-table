@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "EIDOS_Core")(type "KiCad")(uri "${KIPRJMOD}/EIDOS_Core.kicad_sym")(options "")(descr ""))
+)

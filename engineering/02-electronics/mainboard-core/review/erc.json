@@ -1,0 +1,122 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-04T05:39:54",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934",
+            "violations": []
+        },
+        {
+            "path": "/PMIC conversion and remote sense/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/314f42f9-8f21-55c4-a3b9-fadcb97f5cf7",
+            "violations": []
+        },
+        {
+            "path": "/PMIC sequencing, LDOs and enable/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/72c21c05-cd17-542a-a03a-91267a3d7cba",
+            "violations": []
+        },
+        {
+            "path": "/PMIC input and output capacitors/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/9ed83c01-fb1e-5e7e-b12b-86d963f990c0",
+            "violations": []
+        },
+        {
+            "path": "/SoC power domains/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/abe0c938-288d-501b-89a7-50741641d2c3",
+            "violations": []
+        },
+        {
+            "path": "/SoC analog supply filters/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/261b3411-244d-5847-bf36-7299a07489e9",
+            "violations": []
+        },
+        {
+            "path": "/SoC local supply capacitors/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/575baacf-3256-5804-9824-507c18003e8f",
+            "violations": []
+        },
+        {
+            "path": "/LPDDR4 data lanes/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/e321dbf7-3729-515a-ba6a-b1aae117607f",
+            "violations": []
+        },
+        {
+            "path": "/LPDDR4 address, clocks and calibration/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/6db2a5f8-7780-5107-bc78-93d83d74d7cd",
+            "violations": []
+        },
+        {
+            "path": "/LPDDR4 supply balls and local capacitors/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/146441b1-56c1-584b-b95f-cc5e82bf018c",
+            "violations": []
+        },
+        {
+            "path": "/Reference clocks, reset and debug/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/2392a39e-9f07-530e-b9f6-c13d601f8d3e",
+            "violations": []
+        },
+        {
+            "path": "/PMIC management buses/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/efd2817d-c6f5-53a9-a589-4e98a547ecdf",
+            "violations": []
+        },
+        {
+            "path": "/ROM boot configuration/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/af648606-a8b7-5877-9f36-f0055a6f9b0a",
+            "violations": []
+        },
+        {
+            "path": "/Camera interface A1/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/2612189e-e003-5ff9-9afb-5c5a53fef7dc",
+            "violations": []
+        },
+        {
+            "path": "/Camera power branches/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/95bde406-3e86-5ab1-b0a3-691ec3a6e017",
+            "violations": []
+        },
+        {
+            "path": "/Package returns and memory NC balls/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/0a9605c3-ea49-5437-90d4-3657e59c89f0",
+            "violations": []
+        },
+        {
+            "path": "/Unrouted SoC balls 1/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/b941047c-138d-5f68-9cf0-c0efa0471583",
+            "violations": []
+        },
+        {
+            "path": "/Unrouted SoC balls 2/",
+            "uuid_path": "/d06d6e2a-1213-5ee8-8f93-884ae8c91934/2076a8b4-ba2b-5cd4-ab73-36c4038b1938",
+            "violations": []
+        }
+    ],
+    "source": "EIDOS-Mainboard.kicad_sch"
+}

@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "EIDOS")(type "KiCad")(uri "${KIPRJMOD}/EIDOS.kicad_sym")(options "")(descr "Project EIDOS sensor and camera interface"))
+)

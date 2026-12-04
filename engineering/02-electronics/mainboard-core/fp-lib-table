@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "EIDOS_Land")(type "KiCad")(uri "${KIPRJMOD}/EIDOS_Land.pretty")(options "")(descr ""))
+)

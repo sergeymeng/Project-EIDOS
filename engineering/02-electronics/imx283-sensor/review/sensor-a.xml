@@ -1,0 +1,2388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\mengf\Documents\ChatGPT\Project EIDOS\engineering\02-electronics\imx283-sensor\sensor-a.kicad_sch</source>
+    <date>2026-12-04T05:19:04</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Sensor board A | CSI-2 and flex connector</title>
+        <company>Project EIDOS</company>
+        <rev>A1</rev>
+        <date>2026-12-04</date>
+        <source>sensor-a.kicad_sch</source>
+        <comment number="1" value="Engineering prototype | Schematic review"/>
+        <comment number="2" value="Sony IMX283EQJ-C / TI AM62A74AUMHAAMBR"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/">
+      <title_block>
+        <title>Sensor board A | Regulator, clock and control</title>
+        <company>Project EIDOS</company>
+        <rev>A1</rev>
+        <date>2026-12-04</date>
+        <source>clock-power.kicad_sch</source>
+        <comment number="1" value="Engineering prototype | Schematic review"/>
+        <comment number="2" value="Sony IMX283EQJ-C / TI AM62A74AUMHAAMBR"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/">
+      <title_block>
+        <title>Sensor board A | Analog power and reference pins</title>
+        <company>Project EIDOS</company>
+        <rev>A1</rev>
+        <date>2026-12-04</date>
+        <source>analog.kicad_sch</source>
+        <comment number="1" value="Engineering prototype | Schematic review"/>
+        <comment number="2" value="Sony IMX283EQJ-C / TI AM62A74AUMHAAMBR"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/">
+      <title_block>
+        <title>Sensor board A | Digital power and D-PHY bypass</title>
+        <company>Project EIDOS</company>
+        <rev>A1</rev>
+        <date>2026-12-04</date>
+        <source>digital.kicad_sch</source>
+        <comment number="1" value="Engineering prototype | Schematic review"/>
+        <comment number="2" value="Sony IMX283EQJ-C / TI AM62A74AUMHAAMBR"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/Package NC/" tstamps="/ad35733c-7524-5393-bed9-a5e0d8125487/">
+      <title_block>
+        <title>Sensor board A | Package and isolated pads</title>
+        <company>Project EIDOS</company>
+        <rev>A1</rev>
+        <date>2026-12-04</date>
+        <source>package.kicad_sch</source>
+        <comment number="1" value="Engineering prototype | Schematic review"/>
+        <comment number="2" value="Sony IMX283EQJ-C / TI AM62A74AUMHAAMBR"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>FH41-31S-0.5SH(05)</value>
+      <datasheet>https://www.hirose.com/en/product/p/CL0580-2216-0-05</datasheet>
+      <description>Hirose shielded FFC receptacle with bottom signal contacts, S1-S6 shield and MP1/MP2 fittings.</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.hirose.com/en/product/p/CL0580-2216-0-05</field>
+        <field name="Description">Hirose shielded FFC receptacle with bottom signal contacts, S1-S6 shield and MP1/MP2 fittings.</field>
+      </fields>
+      <libsource lib="EIDOS" part="FH41-31S-0.5SH_05" description="Hirose shielded FFC receptacle with bottom signal contacts, S1-S6 shield and MP1/MP2 fittings."/>
+      <property name="Sheetname" value="sensor-a"/>
+      <property name="Sheetfile" value="sensor-a.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57442704-53cb-5f71-985e-aa57680bc825</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="S1"/>
+            <pin num="S2"/>
+            <pin num="S3"/>
+            <pin num="S4"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="S5"/>
+            <pin num="S6"/>
+            <pin num="MP1"/>
+            <pin num="MP2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>IMX283EQJ-C</value>
+      <description>Sony 118-pin LGA, E17Y03 pp. 7-9, 15, 51, 86. Units A-D.</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Sony 118-pin LGA, E17Y03 pp. 7-9, 15, 51, 86. Units A-D.</field>
+      </fields>
+      <libsource lib="EIDOS" part="IMX283EQJ-C" description="Sony 118-pin LGA, E17Y03 pp. 7-9, 15, 51, 86. Units A-D."/>
+      <property name="Sheetname" value="sensor-a"/>
+      <property name="Sheetfile" value="sensor-a.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1eba247-4f52-58d5-8b6e-05985c6423ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="J9"/>
+            <pin num="G9"/>
+            <pin num="K9"/>
+            <pin num="L2"/>
+            <pin num="E10"/>
+            <pin num="F10"/>
+            <pin num="G8"/>
+            <pin num="H9"/>
+            <pin num="N6"/>
+            <pin num="M6"/>
+            <pin num="N8"/>
+            <pin num="M8"/>
+            <pin num="N7"/>
+            <pin num="M7"/>
+            <pin num="N5"/>
+            <pin num="M5"/>
+            <pin num="N9"/>
+            <pin num="M9"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="D9"/>
+            <pin num="A9"/>
+            <pin num="A4"/>
+            <pin num="A8"/>
+            <pin num="A3"/>
+            <pin num="A6"/>
+            <pin num="C1"/>
+            <pin num="C11"/>
+            <pin num="C5"/>
+            <pin num="C3"/>
+            <pin num="C4"/>
+            <pin num="B6"/>
+            <pin num="B9"/>
+            <pin num="B4"/>
+            <pin num="B8"/>
+            <pin num="B3"/>
+            <pin num="B5"/>
+            <pin num="B7"/>
+            <pin num="C2"/>
+            <pin num="C10"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="D1"/>
+            <pin num="G1"/>
+            <pin num="J1"/>
+            <pin num="D11"/>
+            <pin num="G11"/>
+            <pin num="J11"/>
+            <pin num="K1"/>
+            <pin num="K11"/>
+            <pin num="H4"/>
+            <pin num="J4"/>
+            <pin num="J7"/>
+            <pin num="J8"/>
+            <pin num="L8"/>
+            <pin num="L10"/>
+            <pin num="D2"/>
+            <pin num="G2"/>
+            <pin num="J2"/>
+            <pin num="D10"/>
+            <pin num="G10"/>
+            <pin num="J10"/>
+            <pin num="K2"/>
+            <pin num="K10"/>
+            <pin num="H2"/>
+            <pin num="H10"/>
+            <pin num="H3"/>
+            <pin num="K4"/>
+            <pin num="K7"/>
+            <pin num="K8"/>
+            <pin num="N4"/>
+            <pin num="L7"/>
+            <pin num="L9"/>
+          </pins>
+        </unit>
+        <unit name="D">
+          <pins>
+            <pin num="C6"/>
+            <pin num="C7"/>
+            <pin num="C8"/>
+            <pin num="E8"/>
+            <pin num="F8"/>
+            <pin num="F9"/>
+            <pin num="H8"/>
+            <pin num="A5"/>
+            <pin num="A7"/>
+            <pin num="C9"/>
+            <pin num="D3"/>
+            <pin num="D4"/>
+            <pin num="D5"/>
+            <pin num="D6"/>
+            <pin num="D7"/>
+            <pin num="D8"/>
+            <pin num="E1"/>
+            <pin num="E2"/>
+            <pin num="E3"/>
+            <pin num="E4"/>
+            <pin num="E5"/>
+            <pin num="E6"/>
+            <pin num="E7"/>
+            <pin num="E9"/>
+            <pin num="E11"/>
+            <pin num="F1"/>
+            <pin num="F2"/>
+            <pin num="F3"/>
+            <pin num="F4"/>
+            <pin num="F11"/>
+            <pin num="G3"/>
+            <pin num="G4"/>
+            <pin num="H1"/>
+            <pin num="H11"/>
+            <pin num="J3"/>
+            <pin num="J5"/>
+            <pin num="J6"/>
+            <pin num="K3"/>
+            <pin num="K5"/>
+            <pin num="K6"/>
+            <pin num="L1"/>
+            <pin num="L3"/>
+            <pin num="L4"/>
+            <pin num="L5"/>
+            <pin num="L6"/>
+            <pin num="L11"/>
+            <pin num="M3"/>
+            <pin num="M4"/>
+            <pin num="N3"/>
+            <pin num="MP1"/>
+            <pin num="MP2"/>
+            <pin num="MP3"/>
+            <pin num="MP4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>22u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>feab24e6-aa70-5ff2-b7fe-52eabb7be00a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>22u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>0961246e-556c-566c-8009-2672a34ade40</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>1a268109-f413-5ba1-b05a-c59adaf72a10</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>7307a4d6-eee7-5167-9f2e-b1264686b910</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>13.7k 0.1%</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>7d412120-bbc0-5d64-bb61-e078dda1c207</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5.23k 0.1%</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>d6cdc541-d502-5a0f-980b-6be61fd6e5ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>9a3acf51-2515-53a9-a68b-cac5d2d0933e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>33R</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>da21b1a1-74da-5cfc-ba38-a2e29012b7b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>4.7k</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>6005e775-e9f8-5e55-b5c0-c22a5cfa53bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>47k</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>10bbeb80-06f5-538d-ae35-b8912c612de6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>2.2k</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>046b04ef-1d7f-5f4b-888d-8533fa5f9e40</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>2.2k</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>ac75faeb-c37c-5877-84d0-cb69401eaa5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>10k</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>d466fdda-fdd6-501b-bf5e-b661d61d567e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>10k</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>8ef252a7-7bf5-5ef8-beee-8782a03b8983</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10k</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>9f539ab7-626b-55b2-ac18-4eb7213ef121</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>549R 1%</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>be10e5ab-0c12-5cef-9a50-6b8955370b7e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>10k</value>
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Resistor" description="Non-polarised resistor, top pin 1"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>fe309af5-b70d-5e93-b843-e515cf824e2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>AVDD_2V9</value>
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <libsource lib="EIDOS" part="Test_point" description="Low-speed probe land"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>44e22d06-b6d8-59e1-90e5-8db8cd3933af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>CAM_1V2</value>
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <libsource lib="EIDOS" part="Test_point" description="Low-speed probe land"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>6fb4b436-f18a-5eb8-bac2-55a482a62ffa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>CAM_1V8</value>
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <libsource lib="EIDOS" part="Test_point" description="Low-speed probe land"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>43427616-b0d7-573f-855a-04999497fd27</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>SENSOR_INCK</value>
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <libsource lib="EIDOS" part="Test_point" description="Low-speed probe land"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>e55e472c-dfa8-5aed-badc-e0194a1c7a8a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TPS7A9001DSKR</value>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps7a90.pdf</datasheet>
+      <description>TI low-noise 500 mA adjustable LDO with grounded exposed pad 11</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps7a90.pdf</field>
+        <field name="Description">TI low-noise 500 mA adjustable LDO with grounded exposed pad 11</field>
+      </fields>
+      <libsource lib="EIDOS" part="TPS7A9001DSKR" description="TI low-noise 500 mA adjustable LDO with grounded exposed pad 11"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>4f52ccb0-b550-543b-95c6-214cbbf6d457</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="11"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="8"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y1">
+      <value>ECS-2520S18-240-FN-TR</value>
+      <datasheet>https://ecsxtal.com/products/oscillators/surface-mount-oscillators/ecs-2520s/</datasheet>
+      <description>ECS 1.8 V 24 MHz HCMOS oscillator, enable high, disabled output high impedance</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://ecsxtal.com/products/oscillators/surface-mount-oscillators/ecs-2520s/</field>
+        <field name="Description">ECS 1.8 V 24 MHz HCMOS oscillator, enable high, disabled output high impedance</field>
+      </fields>
+      <libsource lib="EIDOS" part="ECS-2520S18-240-FN-TR" description="ECS 1.8 V 24 MHz HCMOS oscillator, enable high, disabled output high impedance"/>
+      <property name="Sheetname" value="Power and clock"/>
+      <property name="Sheetfile" value="clock-power.kicad_sch"/>
+      <sheetpath names="/Power and clock/" tstamps="/1dce0f26-c189-5cfb-b400-97abd36a40fa/"/>
+      <tstamps>c396d176-0485-58ad-8c8b-f61dfd5711f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>a3149923-d757-5c36-8e65-8c2667414a56</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>9c802b37-5395-5c86-843a-1ebad10255b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>a93587d5-6a50-5ac9-aac1-920caed37785</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>6d88ee01-d9b6-5ecf-99f7-917961fc0eba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>4.7u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>a59a521a-3823-534d-98b9-17409ccc1067</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>4.7u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>deed6c24-c2e0-5f1a-9541-0f2a6a39aea5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>77892c16-cea0-5997-b1a3-c25cd273441c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>dd956fb9-de8d-5b77-86ac-1b497b2306e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>35bd85a3-372b-594f-9e3c-24675cae71a1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>4.7u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>5f328e87-cca7-54b1-89cf-76f8bc44f4e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>d6289457-8539-5876-85d6-c3d84eba014d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>4.7u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Analog and bias"/>
+      <property name="Sheetfile" value="analog.kicad_sch"/>
+      <sheetpath names="/Analog and bias/" tstamps="/7745b1cb-2ca5-51d0-8a10-0a467e425b02/"/>
+      <tstamps>747173ec-53e3-57f2-819a-9282811ef7f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>6ae03744-8fa4-57cf-b67f-b6728067e566</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>15d558e9-5086-5ee5-a3d4-442114b4bf1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>9c438bd2-583f-5528-b3f3-5330a103e36e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>2ea9ec97-474d-5369-867d-2efc39ab6172</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>b6e1f0e9-ed38-580a-b7fa-29acb73add74</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>766758a0-e39f-59f6-9407-80c9cbfc59f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>8189adfd-3572-5c2d-96f5-45c0bebb1ac1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>76727984-78a3-5732-8711-81b33d793e25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>b0f1f16c-d870-588e-ac34-db1787cdc2b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>02b7b918-9c6e-5e77-8efc-3abbef75ef92</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C33">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>f414ee44-fb48-5233-8882-8ff5262abd05</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>7be1bcdc-7a92-5c21-a8e4-d9467e03ac73</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>1n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>c8feaec0-5d79-5496-af56-ff9a350922c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C36">
+      <value>1n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>3f97e403-e051-52bf-8f5d-70a3a3638f53</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C37">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>7958feb0-d110-5204-ac2f-2b09d0ec7fa8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C38">
+      <value>1n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>45df4bf1-c849-5b3a-9c9a-2d7616fae2f2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C39">
+      <value>1u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>0234f93b-b252-5379-a25e-d7f2693602be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>100n</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>cec38d83-4861-5baf-b780-cc8026e3c8ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>22u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>67df022d-f3ab-51a5-8ded-400ba561dc9c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>22u</value>
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <libsource lib="EIDOS" part="Capacitor" description="Non-polarised MLCC, top pin 1"/>
+      <property name="Sheetname" value="Digital supplies"/>
+      <property name="Sheetfile" value="digital.kicad_sch"/>
+      <sheetpath names="/Digital supplies/" tstamps="/d865a7c5-22e4-5c44-971d-b776be5083c5/"/>
+      <tstamps>c6a1a77f-d5aa-5465-bcbf-8f0c7d1e648c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>CAM_XCLR</value>
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <libsource lib="EIDOS" part="Test_point" description="Low-speed probe land"/>
+      <property name="Sheetname" value="Package NC"/>
+      <property name="Sheetfile" value="package.kicad_sch"/>
+      <sheetpath names="/Package NC/" tstamps="/ad35733c-7524-5393-bed9-a5e0d8125487/"/>
+      <tstamps>423ec16c-7988-5ec9-a703-c461b65eb1e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>CAM_XVS</value>
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <libsource lib="EIDOS" part="Test_point" description="Low-speed probe land"/>
+      <property name="Sheetname" value="Package NC"/>
+      <property name="Sheetfile" value="package.kicad_sch"/>
+      <sheetpath names="/Package NC/" tstamps="/ad35733c-7524-5393-bed9-a5e0d8125487/"/>
+      <tstamps>acc00f1f-f1c6-578e-8f23-fd410d2d2685</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>SENSOR_XHS</value>
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <libsource lib="EIDOS" part="Test_point" description="Low-speed probe land"/>
+      <property name="Sheetname" value="Package NC"/>
+      <property name="Sheetfile" value="package.kicad_sch"/>
+      <sheetpath names="/Package NC/" tstamps="/ad35733c-7524-5393-bed9-a5e0d8125487/"/>
+      <tstamps>fd6911e0-d813-50bd-9b84-d548c3e4fc2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>GND</value>
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <libsource lib="EIDOS" part="Test_point" description="Low-speed probe land"/>
+      <property name="Sheetname" value="Package NC"/>
+      <property name="Sheetfile" value="package.kicad_sch"/>
+      <sheetpath names="/Package NC/" tstamps="/ad35733c-7524-5393-bed9-a5e0d8125487/"/>
+      <tstamps>4e7e311a-c48d-5df3-9bbf-cbfd9810a249</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>CAM_SCL</value>
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <libsource lib="EIDOS" part="Test_point" description="Low-speed probe land"/>
+      <property name="Sheetname" value="Package NC"/>
+      <property name="Sheetfile" value="package.kicad_sch"/>
+      <sheetpath names="/Package NC/" tstamps="/ad35733c-7524-5393-bed9-a5e0d8125487/"/>
+      <tstamps>a5d99faa-1092-57d3-b4e1-929cbe3e6b80</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>CAM_SDA</value>
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <libsource lib="EIDOS" part="Test_point" description="Low-speed probe land"/>
+      <property name="Sheetname" value="Package NC"/>
+      <property name="Sheetfile" value="package.kicad_sch"/>
+      <sheetpath names="/Package NC/" tstamps="/ad35733c-7524-5393-bed9-a5e0d8125487/"/>
+      <tstamps>134772b9-3cdc-58be-823d-d1ec97b6a17d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="EIDOS" part="Capacitor">
+      <description>Non-polarised MLCC, top pin 1</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Capacitor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised MLCC, top pin 1</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="EIDOS" part="ECS-2520S18-240-FN-TR">
+      <description>ECS 1.8 V 24 MHz HCMOS oscillator, enable high, disabled output high impedance</description>
+      <docs>https://ecsxtal.com/products/oscillators/surface-mount-oscillators/ecs-2520s/</docs>
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">ECS-2520S18-240-FN-TR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://ecsxtal.com/products/oscillators/surface-mount-oscillators/ecs-2520s/</field>
+        <field name="Description">ECS 1.8 V 24 MHz HCMOS oscillator, enable high, disabled output high impedance</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OE" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="OUT" type="tri_state"/>
+        <pin num="4" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="EIDOS" part="FH41-31S-0.5SH_05">
+      <description>Hirose shielded FFC receptacle with bottom signal contacts, S1-S6 shield and MP1/MP2 fittings.</description>
+      <docs>https://www.hirose.com/en/product/p/CL0580-2216-0-05</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">FH41-31S-0.5SH_05</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.hirose.com/en/product/p/CL0580-2216-0-05</field>
+        <field name="Description">Hirose shielded FFC receptacle with bottom signal contacts, S1-S6 shield and MP1/MP2 fittings.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="D0_P" type="passive"/>
+        <pin num="3" name="D0_N" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="D1_P" type="passive"/>
+        <pin num="6" name="D1_N" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+        <pin num="8" name="CLK_P" type="passive"/>
+        <pin num="9" name="CLK_N" type="passive"/>
+        <pin num="10" name="GND" type="passive"/>
+        <pin num="11" name="D2_P" type="passive"/>
+        <pin num="12" name="D2_N" type="passive"/>
+        <pin num="13" name="GND" type="passive"/>
+        <pin num="14" name="D3_P" type="passive"/>
+        <pin num="15" name="D3_N" type="passive"/>
+        <pin num="16" name="GND" type="passive"/>
+        <pin num="17" name="XVS" type="passive"/>
+        <pin num="18" name="GND" type="passive"/>
+        <pin num="19" name="SCL" type="passive"/>
+        <pin num="20" name="SDA" type="passive"/>
+        <pin num="21" name="GND" type="passive"/>
+        <pin num="22" name="XCLR" type="passive"/>
+        <pin num="23" name="CLK_EN" type="passive"/>
+        <pin num="24" name="AVDD_PG" type="passive"/>
+        <pin num="25" name="AV_EN" type="passive"/>
+        <pin num="26" name="1V8" type="passive"/>
+        <pin num="27" name="1V2" type="passive"/>
+        <pin num="28" name="1V2" type="passive"/>
+        <pin num="29" name="GND" type="passive"/>
+        <pin num="30" name="3V3" type="passive"/>
+        <pin num="31" name="3V3" type="passive"/>
+        <pin num="MP1" name="HOLD" type="passive"/>
+        <pin num="MP2" name="HOLD" type="passive"/>
+        <pin num="S1" name="SHIELD" type="passive"/>
+        <pin num="S2" name="SHIELD" type="passive"/>
+        <pin num="S3" name="SHIELD" type="passive"/>
+        <pin num="S4" name="SHIELD" type="passive"/>
+        <pin num="S5" name="SHIELD" type="passive"/>
+        <pin num="S6" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="EIDOS" part="IMX283EQJ-C">
+      <description>Sony 118-pin LGA, E17Y03 pp. 7-9, 15, 51, 86. Units A-D.</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IMX283EQJ-C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Sony 118-pin LGA, E17Y03 pp. 7-9, 15, 51, 86. Units A-D.</field>
+      </fields>
+      <pins>
+        <pin num="A3" name="VDDHVS" type="power_in"/>
+        <pin num="A4" name="VDDHDA1" type="power_in"/>
+        <pin num="A5" name="NC" type="no_connect"/>
+        <pin num="A6" name="VDDHPX" type="power_in"/>
+        <pin num="A7" name="NC" type="no_connect"/>
+        <pin num="A8" name="VDDHDA2" type="power_in"/>
+        <pin num="A9" name="VDDHCP" type="power_in"/>
+        <pin num="B3" name="VSSHVS" type="power_in"/>
+        <pin num="B4" name="VSSHDA1" type="power_in"/>
+        <pin num="B5" name="VSSHPX1" type="power_in"/>
+        <pin num="B6" name="VLOADLM" type="output"/>
+        <pin num="B7" name="VSSHPX2" type="power_in"/>
+        <pin num="B8" name="VSSHDA2" type="power_in"/>
+        <pin num="B9" name="VSSHCP" type="power_in"/>
+        <pin num="C1" name="VDDHCM1" type="power_in"/>
+        <pin num="C2" name="VSSHPX3" type="power_in"/>
+        <pin num="C3" name="VRLT" type="output"/>
+        <pin num="C4" name="VRLS" type="output"/>
+        <pin num="C5" name="VBGR" type="output"/>
+        <pin num="C6" name="BIASRES" type="output"/>
+        <pin num="C7" name="TEST1" type="output"/>
+        <pin num="C8" name="TEST2" type="output"/>
+        <pin num="C9" name="NC" type="no_connect"/>
+        <pin num="C10" name="VSSHPX4" type="power_in"/>
+        <pin num="C11" name="VDDHCM2" type="power_in"/>
+        <pin num="D1" name="VDDLCN1" type="power_in"/>
+        <pin num="D2" name="VSSLCN1" type="power_in"/>
+        <pin num="D3" name="NC" type="no_connect"/>
+        <pin num="D4" name="NC" type="no_connect"/>
+        <pin num="D5" name="NC" type="no_connect"/>
+        <pin num="D6" name="NC" type="no_connect"/>
+        <pin num="D7" name="NC" type="no_connect"/>
+        <pin num="D8" name="NC" type="no_connect"/>
+        <pin num="D9" name="VDDSUB" type="power_in"/>
+        <pin num="D10" name="VSSLCN4" type="power_in"/>
+        <pin num="D11" name="VDDLCN4" type="power_in"/>
+        <pin num="E1" name="NC" type="no_connect"/>
+        <pin num="E2" name="NC" type="no_connect"/>
+        <pin num="E3" name="NC" type="no_connect"/>
+        <pin num="E4" name="NC" type="no_connect"/>
+        <pin num="E5" name="NC" type="no_connect"/>
+        <pin num="E6" name="NC" type="no_connect"/>
+        <pin num="E7" name="NC" type="no_connect"/>
+        <pin num="E8" name="TEST3" type="input"/>
+        <pin num="E9" name="NC" type="no_connect"/>
+        <pin num="E10" name="XVS" type="output"/>
+        <pin num="E11" name="NC" type="no_connect"/>
+        <pin num="F1" name="NC" type="no_connect"/>
+        <pin num="F2" name="NC" type="no_connect"/>
+        <pin num="F3" name="NC" type="no_connect"/>
+        <pin num="F4" name="NC" type="no_connect"/>
+        <pin num="F8" name="TEST4" type="input"/>
+        <pin num="F9" name="TEST5" type="output"/>
+        <pin num="F10" name="XHS" type="output"/>
+        <pin num="F11" name="NC" type="no_connect"/>
+        <pin num="G1" name="VDDLCN2" type="power_in"/>
+        <pin num="G2" name="VSSLCN2" type="power_in"/>
+        <pin num="G3" name="NC" type="no_connect"/>
+        <pin num="G4" name="NC" type="no_connect"/>
+        <pin num="G8" name="SLASEL" type="input"/>
+        <pin num="G9" name="SDA" type="bidirectional"/>
+        <pin num="G10" name="VSSLCN5" type="power_in"/>
+        <pin num="G11" name="VDDLCN5" type="power_in"/>
+        <pin num="H1" name="NC" type="no_connect"/>
+        <pin num="H2" name="VSSLCB1" type="power_in"/>
+        <pin num="H3" name="VSSLPA" type="power_in"/>
+        <pin num="H4" name="VDDLPA" type="power_in"/>
+        <pin num="H8" name="TEST6" type="output"/>
+        <pin num="H9" name="TEST7" type="input"/>
+        <pin num="H10" name="VSSLCB2" type="power_in"/>
+        <pin num="H11" name="NC" type="no_connect"/>
+        <pin num="J1" name="VDDLCN3" type="power_in"/>
+        <pin num="J2" name="VSSLCN3" type="power_in"/>
+        <pin num="J3" name="NC" type="no_connect"/>
+        <pin num="J4" name="VDDLPL1" type="power_in"/>
+        <pin num="J5" name="NC" type="no_connect"/>
+        <pin num="J6" name="NC" type="no_connect"/>
+        <pin num="J7" name="VDDLPL2" type="power_in"/>
+        <pin num="J8" name="VDDLPL3" type="power_in"/>
+        <pin num="J9" name="SCL" type="input"/>
+        <pin num="J10" name="VSSLCN6" type="power_in"/>
+        <pin num="J11" name="VDDLCN6" type="power_in"/>
+        <pin num="K1" name="VDDLSC1" type="power_in"/>
+        <pin num="K2" name="VSSLSC1" type="power_in"/>
+        <pin num="K3" name="NC" type="no_connect"/>
+        <pin num="K4" name="VSSLPL1" type="power_in"/>
+        <pin num="K5" name="NC" type="no_connect"/>
+        <pin num="K6" name="NC" type="no_connect"/>
+        <pin num="K7" name="VSSLPL2" type="power_in"/>
+        <pin num="K8" name="VSSLPL3" type="power_in"/>
+        <pin num="K9" name="XCLR" type="input"/>
+        <pin num="K10" name="VSSLSC2" type="power_in"/>
+        <pin num="K11" name="VDDLSC2" type="power_in"/>
+        <pin num="L1" name="NC" type="no_connect"/>
+        <pin num="L2" name="INCK" type="input"/>
+        <pin num="L3" name="NC" type="no_connect"/>
+        <pin num="L4" name="NC" type="no_connect"/>
+        <pin num="L5" name="NC" type="no_connect"/>
+        <pin num="L6" name="NC" type="no_connect"/>
+        <pin num="L7" name="VSSLIF2" type="power_in"/>
+        <pin num="L8" name="VDDLIF" type="power_in"/>
+        <pin num="L9" name="VSSLIF3" type="power_in"/>
+        <pin num="L10" name="VDDMIO" type="power_in"/>
+        <pin num="L11" name="NC" type="no_connect"/>
+        <pin num="M3" name="NC" type="no_connect"/>
+        <pin num="M4" name="NC" type="no_connect"/>
+        <pin num="M5" name="DMO3N" type="output"/>
+        <pin num="M6" name="DMO1N" type="output"/>
+        <pin num="M7" name="DCKN" type="output"/>
+        <pin num="M8" name="DMO2N" type="output"/>
+        <pin num="M9" name="DMO4N" type="output"/>
+        <pin num="MP1" name="NC_CORNER" type="no_connect"/>
+        <pin num="MP2" name="NC_CORNER" type="no_connect"/>
+        <pin num="MP3" name="NC_CORNER" type="no_connect"/>
+        <pin num="MP4" name="NC_CORNER" type="no_connect"/>
+        <pin num="N3" name="NC" type="no_connect"/>
+        <pin num="N4" name="VSSLIF1" type="power_in"/>
+        <pin num="N5" name="DMO3P" type="output"/>
+        <pin num="N6" name="DMO1P" type="output"/>
+        <pin num="N7" name="DCKP" type="output"/>
+        <pin num="N8" name="DMO2P" type="output"/>
+        <pin num="N9" name="DMO4P" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="EIDOS" part="Resistor">
+      <description>Non-polarised resistor, top pin 1</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarised resistor, top pin 1</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="EIDOS" part="TPS7A9001DSKR">
+      <description>TI low-noise 500 mA adjustable LDO with grounded exposed pad 11</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tps7a90.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS7A9001DSKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps7a90.pdf</field>
+        <field name="Description">TI low-noise 500 mA adjustable LDO with grounded exposed pad 11</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="power_out"/>
+        <pin num="2" name="OUT" type="passive"/>
+        <pin num="3" name="FB" type="input"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="PG" type="open_collector"/>
+        <pin num="6" name="SS_CTRL" type="input"/>
+        <pin num="7" name="EN" type="input"/>
+        <pin num="8" name="NR/SS" type="passive"/>
+        <pin num="9" name="IN" type="power_in"/>
+        <pin num="10" name="IN" type="power_in"/>
+        <pin num="11" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="EIDOS" part="Test_point">
+      <description>Low-speed probe land</description>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">Test_point</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Low-speed probe land</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="EIDOS">
+      <uri>${KIPRJMOD}/EIDOS.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/Analog and bias/VBGR" class="Default">
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="U1" pin="C5" pinfunction="VBGR_C5" pintype="output"/>
+    </net>
+    <net code="2" name="/Analog and bias/VLOADLM" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="U1" pin="B6" pinfunction="VLOADLM_B6" pintype="output"/>
+    </net>
+    <net code="3" name="/Analog and bias/VRLS" class="Default">
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="U1" pin="C4" pinfunction="VRLS_C4" pintype="output"/>
+    </net>
+    <net code="4" name="/Analog and bias/VRLT" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="U1" pin="C3" pinfunction="VRLT_C3" pintype="output"/>
+    </net>
+    <net code="5" name="/CSI0_CLK_N" class="CSI2_100R,Default">
+      <node ref="J1" pin="9" pinfunction="CLK_N_9" pintype="passive"/>
+      <node ref="U1" pin="M7" pinfunction="DCKN_M7" pintype="output"/>
+    </net>
+    <net code="6" name="/CSI0_CLK_P" class="CSI2_100R,Default">
+      <node ref="J1" pin="8" pinfunction="CLK_P_8" pintype="passive"/>
+      <node ref="U1" pin="N7" pinfunction="DCKP_N7" pintype="output"/>
+    </net>
+    <net code="7" name="/CSI0_D0_N" class="CSI2_100R,Default">
+      <node ref="J1" pin="3" pinfunction="D0_N_3" pintype="passive"/>
+      <node ref="U1" pin="M6" pinfunction="DMO1N_M6" pintype="output"/>
+    </net>
+    <net code="8" name="/CSI0_D0_P" class="CSI2_100R,Default">
+      <node ref="J1" pin="2" pinfunction="D0_P_2" pintype="passive"/>
+      <node ref="U1" pin="N6" pinfunction="DMO1P_N6" pintype="output"/>
+    </net>
+    <net code="9" name="/CSI0_D1_N" class="CSI2_100R,Default">
+      <node ref="J1" pin="6" pinfunction="D1_N_6" pintype="passive"/>
+      <node ref="U1" pin="M8" pinfunction="DMO2N_M8" pintype="output"/>
+    </net>
+    <net code="10" name="/CSI0_D1_P" class="CSI2_100R,Default">
+      <node ref="J1" pin="5" pinfunction="D1_P_5" pintype="passive"/>
+      <node ref="U1" pin="N8" pinfunction="DMO2P_N8" pintype="output"/>
+    </net>
+    <net code="11" name="/CSI0_D2_N" class="CSI2_100R,Default">
+      <node ref="J1" pin="12" pinfunction="D2_N_12" pintype="passive"/>
+      <node ref="U1" pin="M5" pinfunction="DMO3N_M5" pintype="output"/>
+    </net>
+    <net code="12" name="/CSI0_D2_P" class="CSI2_100R,Default">
+      <node ref="J1" pin="11" pinfunction="D2_P_11" pintype="passive"/>
+      <node ref="U1" pin="N5" pinfunction="DMO3P_N5" pintype="output"/>
+    </net>
+    <net code="13" name="/CSI0_D3_N" class="CSI2_100R,Default">
+      <node ref="J1" pin="15" pinfunction="D3_N_15" pintype="passive"/>
+      <node ref="U1" pin="M9" pinfunction="DMO4N_M9" pintype="output"/>
+    </net>
+    <net code="14" name="/CSI0_D3_P" class="CSI2_100R,Default">
+      <node ref="J1" pin="14" pinfunction="D3_P_14" pintype="passive"/>
+      <node ref="U1" pin="N9" pinfunction="DMO4P_N9" pintype="output"/>
+    </net>
+    <net code="15" name="/Power and clock/LDO_FB" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="FB_3" pintype="input"/>
+    </net>
+    <net code="16" name="/Power and clock/NR_SS" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="NR/SS_8" pintype="passive"/>
+    </net>
+    <net code="17" name="/Power and clock/XO_OUT" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="Y1" pin="3" pinfunction="OUT_3" pintype="tri_state"/>
+    </net>
+    <net code="18" name="AVDD_2V9" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="A3" pinfunction="VDDHVS_A3" pintype="power_in"/>
+      <node ref="U1" pin="A4" pinfunction="VDDHDA1_A4" pintype="power_in"/>
+      <node ref="U1" pin="A6" pinfunction="VDDHPX_A6" pintype="power_in"/>
+      <node ref="U1" pin="A8" pinfunction="VDDHDA2_A8" pintype="power_in"/>
+      <node ref="U1" pin="A9" pinfunction="VDDHCP_A9" pintype="power_in"/>
+      <node ref="U1" pin="C1" pinfunction="VDDHCM1_C1" pintype="power_in"/>
+      <node ref="U1" pin="C11" pinfunction="VDDHCM2_C11" pintype="power_in"/>
+      <node ref="U1" pin="D9" pinfunction="VDDSUB_D9" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="OUT_1" pintype="power_out"/>
+      <node ref="U2" pin="2" pinfunction="OUT_2" pintype="passive"/>
+    </net>
+    <net code="19" name="CAM_1V2" class="Default">
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="C29" pin="1" pintype="passive"/>
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="C37" pin="1" pintype="passive"/>
+      <node ref="C38" pin="1" pintype="passive"/>
+      <node ref="C39" pin="1" pintype="passive"/>
+      <node ref="C41" pin="1" pintype="passive"/>
+      <node ref="J1" pin="27" pinfunction="1V2_27" pintype="passive"/>
+      <node ref="J1" pin="28" pinfunction="1V2_28" pintype="passive"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D1" pinfunction="VDDLCN1_D1" pintype="power_in"/>
+      <node ref="U1" pin="D11" pinfunction="VDDLCN4_D11" pintype="power_in"/>
+      <node ref="U1" pin="G1" pinfunction="VDDLCN2_G1" pintype="power_in"/>
+      <node ref="U1" pin="G11" pinfunction="VDDLCN5_G11" pintype="power_in"/>
+      <node ref="U1" pin="H4" pinfunction="VDDLPA_H4" pintype="power_in"/>
+      <node ref="U1" pin="J1" pinfunction="VDDLCN3_J1" pintype="power_in"/>
+      <node ref="U1" pin="J11" pinfunction="VDDLCN6_J11" pintype="power_in"/>
+      <node ref="U1" pin="J4" pinfunction="VDDLPL1_J4" pintype="power_in"/>
+      <node ref="U1" pin="J7" pinfunction="VDDLPL2_J7" pintype="power_in"/>
+      <node ref="U1" pin="J8" pinfunction="VDDLPL3_J8" pintype="power_in"/>
+      <node ref="U1" pin="K1" pinfunction="VDDLSC1_K1" pintype="power_in"/>
+      <node ref="U1" pin="K11" pinfunction="VDDLSC2_K11" pintype="power_in"/>
+      <node ref="U1" pin="L8" pinfunction="VDDLIF_L8" pintype="power_in"/>
+    </net>
+    <net code="20" name="CAM_1V8" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C40" pin="1" pintype="passive"/>
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="J1" pin="26" pinfunction="1V8_26" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="H9" pinfunction="TEST7_H9" pintype="input"/>
+      <node ref="U1" pin="L10" pinfunction="VDDMIO_L10" pintype="power_in"/>
+      <node ref="Y1" pin="4" pinfunction="VDD_4" pintype="power_in"/>
+    </net>
+    <net code="21" name="CAM_3V3" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="30" pinfunction="3V3_30" pintype="passive"/>
+      <node ref="J1" pin="31" pinfunction="3V3_31" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="IN_10" pintype="power_in"/>
+      <node ref="U2" pin="9" pinfunction="IN_9" pintype="power_in"/>
+    </net>
+    <net code="22" name="CAM_AVDD_PG" class="Default">
+      <node ref="J1" pin="24" pinfunction="AVDD_PG_24" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="PG_5" pintype="open_collector"/>
+    </net>
+    <net code="23" name="CAM_AV_EN" class="Default">
+      <node ref="J1" pin="25" pinfunction="AV_EN_25" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="EN_7" pintype="input"/>
+    </net>
+    <net code="24" name="CAM_CLK_EN" class="Default">
+      <node ref="J1" pin="23" pinfunction="CLK_EN_23" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="Y1" pin="1" pinfunction="OE_1" pintype="input"/>
+    </net>
+    <net code="25" name="CAM_SCL" class="Default">
+      <node ref="J1" pin="19" pinfunction="SCL_19" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="TP9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="J9" pinfunction="SCL_J9" pintype="input"/>
+    </net>
+    <net code="26" name="CAM_SDA" class="Default">
+      <node ref="J1" pin="20" pinfunction="SDA_20" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="TP10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="G9" pinfunction="SDA_G9" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="CAM_XCLR" class="Default">
+      <node ref="J1" pin="22" pinfunction="XCLR_22" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="TP5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="K9" pinfunction="XCLR_K9" pintype="input"/>
+    </net>
+    <net code="28" name="CAM_XVS" class="Default">
+      <node ref="J1" pin="17" pinfunction="XVS_17" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="TP6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="E10" pinfunction="XVS_E10" pintype="output"/>
+    </net>
+    <net code="29" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="C29" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C33" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="C36" pin="2" pintype="passive"/>
+      <node ref="C37" pin="2" pintype="passive"/>
+      <node ref="C38" pin="2" pintype="passive"/>
+      <node ref="C39" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C40" pin="2" pintype="passive"/>
+      <node ref="C41" pin="2" pintype="passive"/>
+      <node ref="C42" pin="2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J1" pin="10" pinfunction="GND_10" pintype="passive"/>
+      <node ref="J1" pin="13" pinfunction="GND_13" pintype="passive"/>
+      <node ref="J1" pin="16" pinfunction="GND_16" pintype="passive"/>
+      <node ref="J1" pin="18" pinfunction="GND_18" pintype="passive"/>
+      <node ref="J1" pin="21" pinfunction="GND_21" pintype="passive"/>
+      <node ref="J1" pin="29" pinfunction="GND_29" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="J1" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="J1" pin="MP1" pinfunction="HOLD_MP1" pintype="passive"/>
+      <node ref="J1" pin="MP2" pinfunction="HOLD_MP2" pintype="passive"/>
+      <node ref="J1" pin="S1" pinfunction="SHIELD_S1" pintype="passive"/>
+      <node ref="J1" pin="S2" pinfunction="SHIELD_S2" pintype="passive"/>
+      <node ref="J1" pin="S3" pinfunction="SHIELD_S3" pintype="passive"/>
+      <node ref="J1" pin="S4" pinfunction="SHIELD_S4" pintype="passive"/>
+      <node ref="J1" pin="S5" pinfunction="SHIELD_S5" pintype="passive"/>
+      <node ref="J1" pin="S6" pinfunction="SHIELD_S6" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="TP8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="B3" pinfunction="VSSHVS_B3" pintype="power_in"/>
+      <node ref="U1" pin="B4" pinfunction="VSSHDA1_B4" pintype="power_in"/>
+      <node ref="U1" pin="B5" pinfunction="VSSHPX1_B5" pintype="power_in"/>
+      <node ref="U1" pin="B7" pinfunction="VSSHPX2_B7" pintype="power_in"/>
+      <node ref="U1" pin="B8" pinfunction="VSSHDA2_B8" pintype="power_in"/>
+      <node ref="U1" pin="B9" pinfunction="VSSHCP_B9" pintype="power_in"/>
+      <node ref="U1" pin="C10" pinfunction="VSSHPX4_C10" pintype="power_in"/>
+      <node ref="U1" pin="C2" pinfunction="VSSHPX3_C2" pintype="power_in"/>
+      <node ref="U1" pin="D10" pinfunction="VSSLCN4_D10" pintype="power_in"/>
+      <node ref="U1" pin="D2" pinfunction="VSSLCN1_D2" pintype="power_in"/>
+      <node ref="U1" pin="G10" pinfunction="VSSLCN5_G10" pintype="power_in"/>
+      <node ref="U1" pin="G2" pinfunction="VSSLCN2_G2" pintype="power_in"/>
+      <node ref="U1" pin="G8" pinfunction="SLASEL_G8" pintype="input"/>
+      <node ref="U1" pin="H10" pinfunction="VSSLCB2_H10" pintype="power_in"/>
+      <node ref="U1" pin="H2" pinfunction="VSSLCB1_H2" pintype="power_in"/>
+      <node ref="U1" pin="H3" pinfunction="VSSLPA_H3" pintype="power_in"/>
+      <node ref="U1" pin="J10" pinfunction="VSSLCN6_J10" pintype="power_in"/>
+      <node ref="U1" pin="J2" pinfunction="VSSLCN3_J2" pintype="power_in"/>
+      <node ref="U1" pin="K10" pinfunction="VSSLSC2_K10" pintype="power_in"/>
+      <node ref="U1" pin="K2" pinfunction="VSSLSC1_K2" pintype="power_in"/>
+      <node ref="U1" pin="K4" pinfunction="VSSLPL1_K4" pintype="power_in"/>
+      <node ref="U1" pin="K7" pinfunction="VSSLPL2_K7" pintype="power_in"/>
+      <node ref="U1" pin="K8" pinfunction="VSSLPL3_K8" pintype="power_in"/>
+      <node ref="U1" pin="L7" pinfunction="VSSLIF2_L7" pintype="power_in"/>
+      <node ref="U1" pin="L9" pinfunction="VSSLIF3_L9" pintype="power_in"/>
+      <node ref="U1" pin="N4" pinfunction="VSSLIF1_N4" pintype="power_in"/>
+      <node ref="U2" pin="11" pinfunction="EP_11" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U2" pin="6" pinfunction="SS_CTRL_6" pintype="input"/>
+      <node ref="Y1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="30" name="SENSOR_INCK" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="L2" pinfunction="INCK_L2" pintype="input"/>
+    </net>
+    <net code="31" name="SENSOR_XHS" class="Default">
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="TP7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="F10" pinfunction="XHS_F10" pintype="output"/>
+    </net>
+    <net code="32" name="unconnected-(U1D-BIASRES-PadC6)" class="Default">
+      <node ref="U1" pin="C6" pinfunction="BIASRES_C6" pintype="output+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(U1D-NC-PadA5)" class="Default">
+      <node ref="U1" pin="A5" pinfunction="NC_A5" pintype="no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(U1D-NC-PadA7)" class="Default">
+      <node ref="U1" pin="A7" pinfunction="NC_A7" pintype="no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(U1D-NC-PadC9)" class="Default">
+      <node ref="U1" pin="C9" pinfunction="NC_C9" pintype="no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(U1D-NC-PadD3)" class="Default">
+      <node ref="U1" pin="D3" pinfunction="NC_D3" pintype="no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(U1D-NC-PadD4)" class="Default">
+      <node ref="U1" pin="D4" pinfunction="NC_D4" pintype="no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(U1D-NC-PadD5)" class="Default">
+      <node ref="U1" pin="D5" pinfunction="NC_D5" pintype="no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(U1D-NC-PadD6)" class="Default">
+      <node ref="U1" pin="D6" pinfunction="NC_D6" pintype="no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(U1D-NC-PadD7)" class="Default">
+      <node ref="U1" pin="D7" pinfunction="NC_D7" pintype="no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(U1D-NC-PadD8)" class="Default">
+      <node ref="U1" pin="D8" pinfunction="NC_D8" pintype="no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(U1D-NC-PadE1)" class="Default">
+      <node ref="U1" pin="E1" pinfunction="NC_E1" pintype="no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(U1D-NC-PadE2)" class="Default">
+      <node ref="U1" pin="E2" pinfunction="NC_E2" pintype="no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(U1D-NC-PadE3)" class="Default">
+      <node ref="U1" pin="E3" pinfunction="NC_E3" pintype="no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(U1D-NC-PadE4)" class="Default">
+      <node ref="U1" pin="E4" pinfunction="NC_E4" pintype="no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(U1D-NC-PadE5)" class="Default">
+      <node ref="U1" pin="E5" pinfunction="NC_E5" pintype="no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(U1D-NC-PadE6)" class="Default">
+      <node ref="U1" pin="E6" pinfunction="NC_E6" pintype="no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U1D-NC-PadE7)" class="Default">
+      <node ref="U1" pin="E7" pinfunction="NC_E7" pintype="no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U1D-NC-PadE9)" class="Default">
+      <node ref="U1" pin="E9" pinfunction="NC_E9" pintype="no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U1D-NC-PadE11)" class="Default">
+      <node ref="U1" pin="E11" pinfunction="NC_E11" pintype="no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U1D-NC-PadF1)" class="Default">
+      <node ref="U1" pin="F1" pinfunction="NC_F1" pintype="no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U1D-NC-PadF2)" class="Default">
+      <node ref="U1" pin="F2" pinfunction="NC_F2" pintype="no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U1D-NC-PadF3)" class="Default">
+      <node ref="U1" pin="F3" pinfunction="NC_F3" pintype="no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U1D-NC-PadF4)" class="Default">
+      <node ref="U1" pin="F4" pinfunction="NC_F4" pintype="no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U1D-NC-PadF11)" class="Default">
+      <node ref="U1" pin="F11" pinfunction="NC_F11" pintype="no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(U1D-NC-PadG3)" class="Default">
+      <node ref="U1" pin="G3" pinfunction="NC_G3" pintype="no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(U1D-NC-PadG4)" class="Default">
+      <node ref="U1" pin="G4" pinfunction="NC_G4" pintype="no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(U1D-NC-PadH1)" class="Default">
+      <node ref="U1" pin="H1" pinfunction="NC_H1" pintype="no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(U1D-NC-PadH11)" class="Default">
+      <node ref="U1" pin="H11" pinfunction="NC_H11" pintype="no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U1D-NC-PadJ3)" class="Default">
+      <node ref="U1" pin="J3" pinfunction="NC_J3" pintype="no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U1D-NC-PadJ5)" class="Default">
+      <node ref="U1" pin="J5" pinfunction="NC_J5" pintype="no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U1D-NC-PadJ6)" class="Default">
+      <node ref="U1" pin="J6" pinfunction="NC_J6" pintype="no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U1D-NC-PadK3)" class="Default">
+      <node ref="U1" pin="K3" pinfunction="NC_K3" pintype="no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U1D-NC-PadK5)" class="Default">
+      <node ref="U1" pin="K5" pinfunction="NC_K5" pintype="no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U1D-NC-PadK6)" class="Default">
+      <node ref="U1" pin="K6" pinfunction="NC_K6" pintype="no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U1D-NC-PadL1)" class="Default">
+      <node ref="U1" pin="L1" pinfunction="NC_L1" pintype="no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U1D-NC-PadL3)" class="Default">
+      <node ref="U1" pin="L3" pinfunction="NC_L3" pintype="no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(U1D-NC-PadL4)" class="Default">
+      <node ref="U1" pin="L4" pinfunction="NC_L4" pintype="no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U1D-NC-PadL5)" class="Default">
+      <node ref="U1" pin="L5" pinfunction="NC_L5" pintype="no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U1D-NC-PadL6)" class="Default">
+      <node ref="U1" pin="L6" pinfunction="NC_L6" pintype="no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U1D-NC-PadL11)" class="Default">
+      <node ref="U1" pin="L11" pinfunction="NC_L11" pintype="no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U1D-NC-PadM3)" class="Default">
+      <node ref="U1" pin="M3" pinfunction="NC_M3" pintype="no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U1D-NC-PadM4)" class="Default">
+      <node ref="U1" pin="M4" pinfunction="NC_M4" pintype="no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U1D-NC-PadN3)" class="Default">
+      <node ref="U1" pin="N3" pinfunction="NC_N3" pintype="no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U1D-NC_CORNER-PadMP1)" class="Default">
+      <node ref="U1" pin="MP1" pinfunction="NC_CORNER_MP1" pintype="no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U1D-NC_CORNER-PadMP2)" class="Default">
+      <node ref="U1" pin="MP2" pinfunction="NC_CORNER_MP2" pintype="no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U1D-NC_CORNER-PadMP3)" class="Default">
+      <node ref="U1" pin="MP3" pinfunction="NC_CORNER_MP3" pintype="no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U1D-NC_CORNER-PadMP4)" class="Default">
+      <node ref="U1" pin="MP4" pinfunction="NC_CORNER_MP4" pintype="no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U1D-TEST1-PadC7)" class="Default">
+      <node ref="U1" pin="C7" pinfunction="TEST1_C7" pintype="output+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U1D-TEST2-PadC8)" class="Default">
+      <node ref="U1" pin="C8" pinfunction="TEST2_C8" pintype="output+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U1D-TEST3-PadE8)" class="Default">
+      <node ref="U1" pin="E8" pinfunction="TEST3_E8" pintype="input+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U1D-TEST4-PadF8)" class="Default">
+      <node ref="U1" pin="F8" pinfunction="TEST4_F8" pintype="input+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U1D-TEST5-PadF9)" class="Default">
+      <node ref="U1" pin="F9" pinfunction="TEST5_F9" pintype="output+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U1D-TEST6-PadH8)" class="Default">
+      <node ref="U1" pin="H8" pinfunction="TEST6_H8" pintype="output+no_connect"/>
+    </net>
+  </nets>
+</export>

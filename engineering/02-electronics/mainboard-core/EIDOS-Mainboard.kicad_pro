@@ -1,0 +1,105 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {},
+      "track_widths": [],
+      "via_dimensions": []
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "EIDOS-Mainboard.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [],
+    "meta": {
+      "version": 0
+    }
+  },
+  "pcbnew": {
+    "page_layout_descr_file": ""
+  },
+  "sheets": [
+    [
+      "d06d6e2a-1213-5ee8-8f93-884ae8c91934",
+      "EIDOS system mainboard"
+    ],
+    [
+      "314f42f9-8f21-55c4-a3b9-fadcb97f5cf7",
+      "PMIC conversion and remote sense"
+    ],
+    [
+      "72c21c05-cd17-542a-a03a-91267a3d7cba",
+      "PMIC sequencing, LDOs and enable"
+    ],
+    [
+      "9ed83c01-fb1e-5e7e-b12b-86d963f990c0",
+      "PMIC input and output capacitors"
+    ],
+    [
+      "abe0c938-288d-501b-89a7-50741641d2c3",
+      "SoC power domains"
+    ],
+    [
+      "261b3411-244d-5847-bf36-7299a07489e9",
+      "SoC analog supply filters"
+    ],
+    [
+      "575baacf-3256-5804-9824-507c18003e8f",
+      "SoC local supply capacitors"
+    ],
+    [
+      "e321dbf7-3729-515a-ba6a-b1aae117607f",
+      "LPDDR4 data lanes"
+    ],
+    [
+      "6db2a5f8-7780-5107-bc78-93d83d74d7cd",
+      "LPDDR4 address, clocks and calibration"
+    ],
+    [
+      "146441b1-56c1-584b-b95f-cc5e82bf018c",
+      "LPDDR4 supply balls and local capacitors"
+    ],
+    [
+      "2392a39e-9f07-530e-b9f6-c13d601f8d3e",
+      "Reference clocks, reset and debug"
+    ],
+    [
+      "efd2817d-c6f5-53a9-a589-4e98a547ecdf",
+      "PMIC management buses"
+    ],
+    [
+      "af648606-a8b7-5877-9f36-f0055a6f9b0a",
+      "ROM boot configuration"
+    ],
+    [
+      "2612189e-e003-5ff9-9afb-5c5a53fef7dc",
+      "Camera interface A1"
+    ],
+    [
+      "95bde406-3e86-5ab1-b0a3-691ec3a6e017",
+      "Camera power branches"
+    ],
+    [
+      "0a9605c3-ea49-5437-90d4-3657e59c89f0",
+      "Package returns and memory NC balls"
+    ],
+    [
+      "b941047c-138d-5f68-9cf0-c0efa0471583",
+      "Unrouted SoC balls 1"
+    ],
+    [
+      "2076a8b4-ba2b-5cd4-ab73-36c4038b1938",
+      "Unrouted SoC balls 2"
+    ]
+  ],
+  "text_variables": {}
+}

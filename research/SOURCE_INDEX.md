@@ -1,12 +1,20 @@
 # Project EIDOS 资料来源索引
 
-采集日期 2026-12-04（英国）。56 份独立归档的资料，包括 27 份 PDF 与 3 份实拍输入，另有 12 个固定提交的主仓库。仓库内部文档与子模块未重复计数。
+2026-12-04 增补用户从索尼人员处取得的 IMX283 文件 EQ01–EQ05。按精确料号、页码和工作表定位设计输入。[五份原件与版本索引](01-sensors/IMX283/EQJ-C/SENSOR_SOURCE_INDEX.md) · [从 CMOS 出发的工程资料](01-sensors/IMX283/EQJ-C/ENGINEERING_SOURCES.md)
+
+2026-12-04 增补见 [IMX283 专题来源](01-sensors/IMX283/SOURCE_INDEX.md)，包括 Sony 模式表、固定版本驱动、制造资料、现场问题及参考镜头。[此前四种 CMOS 分开保存](archive/2026-12-04-pre-IMX283/README.md)。以下首批资料于同日在英国采集，含 56 份独立归档的资料，包括 27 份 PDF 与 3 份实拍输入，另有 12 个固定提交的主仓库。仓库内部文档与子模块未重复计数。
 
 每个条目记录适用范围、原始发布者、文内位置及保存状态。PDF 页码按文件页序从 1 开始。没有声明开放许可的公开文档在本库用作研究参考，公开重发须检查原条款。网页快照保存 HTML 正文，外链图片、交互价格与脚本可能需要访问原站。文档时间不明时，以本次采集日期定位快照。
 
 正文按领域检索，[工程报告](RESEARCH_REPORT.md)、[尚缺资料](KNOWLEDGE_GAPS.md)、[风险登记](RISK_REGISTER.md) 使用同一来源编号。
 
 ## 01　传感器
+
+- **EQ01　IMX283EQJ-C 数据手册**。E17Y03，86 页。第 8–18、44、73、75–77、82–86 页分别涉及引脚与电气、模式、切换、上电和封装光学。[本地原件](<01-sensors/IMX283/EQJ-C/sources/Sony-IMX283/IMX283EQJ-C_Data_Sheet(E17Y03)_171110(2).pdf>)
+- **EQ02　CQJ 与 EQJ 共用支持包**。Rev.1.0，2017-10-24。第 1、22–24 页说明光学差异，第 26 页载修订记录。[本地原件](<01-sensors/IMX283/EQJ-C/sources/Sony-IMX283/IMX283_Support_Package_E_(1.0).pdf>)
+- **EQ03　3840 × 2160 寄存器示例**。文件名标记 230529，模式和帧时序见 `ModeRegisters!F7:F16`。[本地原件](<01-sensors/IMX283/EQJ-C/sources/Sony-IMX283/IMX283_SettingRegisters_3840x2160_60fps230529.xlsx>)
+- **EQ04　5472 × 3648 寄存器示例**。文件名标记 230529，见 `ModeRegisters` 的 E、F 列。[本地原件](<01-sensors/IMX283/EQJ-C/sources/Sony-IMX283/IMX283_SettingRegisters_5472x3648_25fps_230529.xlsx>)
+- **EQ05　多模式寄存器工作簿**。文件名标记 231011，见 `StandbyCancelSequence`、`ModeRegisters`、`ReadoutPixelImage`。[本地原件](<01-sensors/IMX283/EQJ-C/sources/Sony-IMX283/IMX283_SettingRegisters_231011.xlsx>)
 
 - **S01　彩色静态与窗口模式、应用范围**。Ver.1.0，2018，PDF 1 描述、2 Device Structure / Basic Drive Mode。原发布者公开研究资料，保留版权；未确认开放再分发许可。[本地原件](<01-sensors/IMX571BQR.pdf>) · [来源](https://www.sony-semicon.com/files/62/pdf/p-13_IMX571BQR_Flyer.pdf)
 - **S02　独立后缀与适用市场**。Ver.1.0，2019，PDF 1 应用、2 像素阵列与模式。原发布者公开研究资料，保留版权；未确认开放再分发许可。[本地原件](<01-sensors/IMX571BQR-J.pdf>) · [来源](https://www.sony-semicon.com/files/62/pdf/p-12_IMX571BQR-J_Flyer.pdf)
@@ -38,6 +46,8 @@
 - [IMX530/fw/miv-rv32i-cxp-device/src/application/main.c](<02-interfaces/mpf100-qcxp-kit-slvs-cxp/IMX530/fw/miv-rv32i-cxp-device/src/application/main.c>)
 
 ## 03　FPGA、SoM 与处理器
+
+2026-12-04 主板核心 A0 的 TI AMB 484 球资料、原始 SK CAD、DDR 布线指南、PMIC NVM 以及 Micron FW 双秩内存原件，见[AM62A 原厂资料与本地指纹](03-compute/am62a-core/SOURCE_INDEX.md)。
 
 - **F01　收发器、lane 分组、参考时钟**。DS00004164L，收发器手册，配置及参考时钟章节，按适用器件索引。原发布者公开研究资料，保留版权；未确认开放再分发许可。[本地原件](<03-compute/PolarFire-transceivers.pdf>) · [来源](https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/UserGuides/PolarFire_FPGA_and_PolarFire_SoC_FPGA_Transceiver_User_Guide_VB.pdf)
 - **F02　FPGA 封装、FMC 类型、DDR 与参考时钟**。UG0872 Rev 2.0，PDF 15 §4.8.2 与 22 §4.13.5；印刷页 13 与 20。原发布者公开研究资料，保留版权；未确认开放再分发许可。[本地原件](<03-compute/MPF300-video-kit.pdf>) · [来源](https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/UserGuides/microsemi_polarfire_mpf300t_fpga_video_kit_user_guide_v1.pdf)
@@ -256,6 +266,11 @@ a8da3457f2df45e06259a6423354390e7bda271d software/misc-tools-utilities (remotes/
 | D01 | 1176100 | `abdecfd8e104e8b86cc054d3a40b677bb2ebe87131bfde080a1df3ee16eb2f8d` |
 | D02 | 33154714 | `43c504dfabbaa9d6699604e3dbebc16b530519270af8b3143ba7f3bac5e03f58` |
 | D03 | 922359 | `3ff72638c049336f2fd0471810498e38de7c3ab88b3299f099033eb6ea7de24a` |
+| EQ01 | 1249396 | `fd2ba74caae64129dd817984b84a479ce90800b4a5f0aa737f51c3612ad30f0f` |
+| EQ02 | 1490563 | `6f5b36c1a31ac123e2405d1a7567d4c7226bac4bdacf081978bc67fb4da64741` |
+| EQ03 | 326621 | `23483db71b9d716ebf16d975b3386776c9cdef238dc69875d5a4ff306e874a9a` |
+| EQ04 | 326564 | `9a6588c6d4f4c81fedb6a499b4b5bc7fc4b8f12d6aac78a2d96b074643cbca5a` |
+| EQ05 | 293723 | `6c31cc21478f85c6b0454c31b1f8f434713caeb0dd861b7a5b0b9ceb26ae9d6f` |
 | E01 | 548111 | `24fdd06e9610b2a6d7e31cbcc54aa690f3cc1603c28e158e22f8829ed30b3d52` |
 | E02 | 990431 | `4d8fda85e56746a9275f9f7060ea51be3ac51d395abbf4cf4866316cb6c534bb` |
 | F01 | 5562490 | `596a3179e924a0b7283f4ad39d92bfe40ff0e1c2aef48730401661a79f71f311` |

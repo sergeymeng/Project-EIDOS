@@ -1,0 +1,4770 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1dce0f26-c189-5cfb-b400-97abd36a40fa")
+	(paper "A4")
+	(title_block
+		(title "Sensor board A | Regulator, clock and control")
+		(date "2026-12-04")
+		(rev "A1")
+		(company "Project EIDOS")
+		(comment 1 "Engineering prototype | Schematic review")
+		(comment 2 "Sony IMX283EQJ-C / TI AM62A74AUMHAAMBR")
+	)
+	(lib_symbols
+		(symbol "EIDOS:Capacitor"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.72)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Value" "Capacitor"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Description" "Non-polarised MLCC, top pin 1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(symbol "Capacitor_1_1"
+				(polyline
+					(pts
+						(xy -1.9685 0.5715) (xy 1.9685 0.5715)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.9685 -0.5715) (xy 1.9685 -0.5715)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.2385)
+					(name ""
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.2385)
+					(name ""
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EIDOS:ECS-2520S18-240-FN-TR"
+			(pin_names
+				(offset 0.72)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Value" "ECS-2520S18-240-FN-TR"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Datasheet" "https://ecsxtal.com/products/oscillators/surface-mount-oscillators/ecs-2520s/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Description" "ECS 1.8 V 24 MHz HCMOS oscillator, enable high, disabled output high impedance"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(symbol "ECS-2520S18-240-FN-TR_1_1"
+				(rectangle
+					(start -11.43 2.54)
+					(end 11.43 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -15.24 -7.62 0)
+					(length 3.81)
+					(name "OE"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -7.62 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 15.24 0 180)
+					(length 3.81)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 0 0)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EIDOS:Resistor"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.72)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Value" "Resistor"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Description" "Non-polarised resistor, top pin 1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(symbol "Resistor_1_1"
+				(rectangle
+					(start -0.9525 1.905)
+					(end 0.9525 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.905)
+					(name ""
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.905)
+					(name ""
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EIDOS:TPS7A9001DSKR"
+			(pin_names
+				(offset 0.72)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Value" "TPS7A9001DSKR"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a90.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Description" "TI low-noise 500 mA adjustable LDO with grounded exposed pad 11"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(symbol "TPS7A9001DSKR_1_1"
+				(rectangle
+					(start -15.24 2.54)
+					(end 15.24 -29.21)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_out line
+					(at 19.05 0 180)
+					(length 3.81)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 19.05 -3.81 180)
+					(length 3.81)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 19.05 -11.43 180)
+					(length 3.81)
+					(name "FB"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -19.05 -19.05 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 19.05 -26.67 180)
+					(length 3.81)
+					(name "PG"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -19.05 -15.24 0)
+					(length 3.81)
+					(name "SS_CTRL"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -19.05 -7.62 0)
+					(length 3.81)
+					(name "EN"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 19.05 -19.05 180)
+					(length 3.81)
+					(name "NR/SS"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -19.05 0 0)
+					(length 3.81)
+					(name "IN"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -19.05 -3.81 0)
+					(length 3.81)
+					(name "IN"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -19.05 -22.86 0)
+					(length 3.81)
+					(name "EP"
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EIDOS:Test_point"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.72)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Value" "Test_point"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(property "Description" "Low-speed probe land"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.13 1.13)
+					)
+				)
+			)
+			(symbol "Test_point_1_1"
+				(circle
+					(center 0 2.54)
+					(radius 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 90)
+					(length 1.524)
+					(name ""
+						(effects
+							(font
+								(size 1.03 1.03)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.96 0.96)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "2.896 V nominal. SS_CTRL = GND.\nPG uses the switched I/O rail."
+		(exclude_from_sim no)
+		(at 17.78 82.55 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "2c557a76-e192-5dc2-9335-fd82a17fe091")
+	)
+	(text "R4 at Y1. TP4 at the U1 clock input.\nR6 holds INCK low when Y1 is disabled."
+		(exclude_from_sim no)
+		(at 17.78 176.53 0)
+		(effects
+			(font
+				(size 1.07 1.07)
+			)
+			(justify left top)
+		)
+		(uuid "347e09a1-80a3-525d-9d53-dea8ce650fab")
+	)
+	(text "Local analog regulator, clock and controls"
+		(exclude_from_sim no)
+		(at 17.78 15.24 0)
+		(effects
+			(font
+				(size 2.48 2.48)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "34957432-9550-55ea-b4ab-50064bcdd42f")
+	)
+	(text "24 MHz reference"
+		(exclude_from_sim no)
+		(at 17.78 109.22 0)
+		(effects
+			(font
+				(size 1.43 1.43)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "a8036136-f3a0-5634-9099-dfec45ce8eb6")
+	)
+	(text "Input, output and soft start"
+		(exclude_from_sim no)
+		(at 139.7 33.02 0)
+		(effects
+			(font
+				(size 1.43 1.43)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "a87a7869-9bee-5b78-bea6-1219dc3c3dee")
+	)
+	(text "Output setting"
+		(exclude_from_sim no)
+		(at 139.7 66.04 0)
+		(effects
+			(font
+				(size 1.43 1.43)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "afc13d8e-6419-5df3-8d22-59c834644021")
+	)
+	(text "Power enters from J1   /   CAM_1V8 is the only pull-up supply on the camera bus"
+		(exclude_from_sim no)
+		(at 17.78 21.59 0)
+		(effects
+			(font
+				(size 1.21 1.21)
+			)
+			(justify left top)
+		)
+		(uuid "b611a226-23ec-53c9-84ee-6d4ea14c4621")
+	)
+	(text "Pull-ups and reset default"
+		(exclude_from_sim no)
+		(at 156.21 109.22 0)
+		(effects
+			(font
+				(size 1.43 1.43)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "e370f1f9-acd1-5492-aba7-a0d07e73944e")
+	)
+	(junction
+		(at 171.45 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07405b65-dc44-5b8c-84ec-3d755a35bf60")
+	)
+	(junction
+		(at 46.99 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e302ab1-8186-562e-8747-056235446f8f")
+	)
+	(junction
+		(at 99.06 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d831507-73ff-528b-b1a5-3e91ab973c12")
+	)
+	(junction
+		(at 46.99 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6cc808c-1823-5629-9a09-9eb98ecf1e6b")
+	)
+	(junction
+		(at 46.99 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e404dcfb-e24d-5ee3-b65e-4618f8ebc6fc")
+	)
+	(wire
+		(pts
+			(xy 233.68 149.86) (xy 233.68 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00cebbac-50f3-514e-9daa-874757f12165")
+	)
+	(wire
+		(pts
+			(xy 57.15 137.16) (xy 52.07 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0563d125-47cc-5596-927c-1f7919dc69e2")
+	)
+	(wire
+		(pts
+			(xy 265.43 57.15) (xy 261.62 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0610a4c2-a9f2-53ed-8628-24171722b262")
+	)
+	(wire
+		(pts
+			(xy 73.66 99.06) (xy 77.47 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0742cd0f-ef55-5a20-a5e2-210b3fa846fb")
+	)
+	(wire
+		(pts
+			(xy 233.68 132.08) (xy 233.68 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c7dd6ce-179e-5188-97a6-9bbe6ac00b67")
+	)
+	(polyline
+		(pts
+			(xy 17.78 105.41) (xy 279.4 105.41)
+		)
+		(stroke
+			(width 0.25)
+			(type default)
+			(color 45 85 102 1)
+		)
+		(uuid "0e242ed5-2367-53e0-9e01-8af23dc052a3")
+	)
+	(wire
+		(pts
+			(xy 49.53 153.67) (xy 49.53 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15243ea4-0b22-58aa-a86b-f112d0b07f93")
+	)
+	(wire
+		(pts
+			(xy 125.73 134.62) (xy 125.73 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17083df5-0ae5-53b7-bfca-0e8d098683ed")
+	)
+	(wire
+		(pts
+			(xy 125.73 161.29) (xy 125.73 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1815fcaf-1aca-50b4-9e12-a313ee79468a")
+	)
+	(wire
+		(pts
+			(xy 125.73 165.1) (xy 121.92 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1edca409-e440-5a62-98fc-522d6431be85")
+	)
+	(wire
+		(pts
+			(xy 265.43 41.91) (xy 261.62 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23e338f5-1d5f-5331-9059-caa8e9943f36")
+	)
+	(wire
+		(pts
+			(xy 271.78 124.46) (xy 271.78 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24c9fb4b-cd1c-54fb-a046-7adb2f65b0f5")
+	)
+	(wire
+		(pts
+			(xy 171.45 97.79) (xy 171.45 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "273b9dde-5916-5ee3-8be0-67041d8cf000")
+	)
+	(wire
+		(pts
+			(xy 219.71 57.15) (xy 215.9 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d38c553-ead1-52d8-b297-afe5151bed7e")
+	)
+	(wire
+		(pts
+			(xy 24.13 96.52) (xy 24.13 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f457c26-35b4-5862-9514-0b1544681200")
+	)
+	(wire
+		(pts
+			(xy 100.33 99.06) (xy 104.14 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3232cbb2-0ace-5d57-8420-b3d6d4f9a909")
+	)
+	(wire
+		(pts
+			(xy 233.68 146.05) (xy 229.87 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32498269-3b57-5917-82f5-2726732b533a")
+	)
+	(wire
+		(pts
+			(xy 99.06 45.72) (xy 102.87 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "336e6c41-3a64-59bb-ad20-5bc31588f7f8")
+	)
+	(wire
+		(pts
+			(xy 125.73 153.67) (xy 125.73 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33eed6c8-9b23-58c9-8dcf-84b240c24526")
+	)
+	(wire
+		(pts
+			(xy 271.78 132.08) (xy 271.78 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3630dc9c-8d8a-5201-9a05-873627d1d0e2")
+	)
+	(wire
+		(pts
+			(xy 90.17 45.72) (xy 99.06 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "390cccf1-853c-51f9-8db5-2f5bb17e38ad")
+	)
+	(wire
+		(pts
+			(xy 184.15 146.05) (xy 180.34 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39434923-3fe4-5459-92d1-7a9f34f1836e")
+	)
+	(wire
+		(pts
+			(xy 90.17 57.15) (xy 95.25 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40d5989c-d8ad-5db7-b2eb-c9ade07b0b5b")
+	)
+	(wire
+		(pts
+			(xy 73.66 96.52) (xy 73.66 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47981a84-aea0-5008-bfca-2ec265579141")
+	)
+	(wire
+		(pts
+			(xy 217.17 87.63) (xy 217.17 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48d54621-3126-50fe-9b1e-ff041c363183")
+	)
+	(wire
+		(pts
+			(xy 90.17 64.77) (xy 95.25 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bd79e41-7f08-5f0d-a912-0d0b6661e281")
+	)
+	(wire
+		(pts
+			(xy 271.78 135.89) (xy 267.97 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e159983-e0a8-581c-8e98-6d4d2a0d6a53")
+	)
+	(wire
+		(pts
+			(xy 217.17 80.01) (xy 217.17 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e8c3636-4983-5445-b6e8-e3985a8c9af9")
+	)
+	(wire
+		(pts
+			(xy 24.13 99.06) (xy 27.94 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56b3abd6-e333-5f20-b713-bfcf7d1400eb")
+	)
+	(wire
+		(pts
+			(xy 184.15 161.29) (xy 180.34 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "584d668e-0556-557e-970e-f0a35fb691cf")
+	)
+	(wire
+		(pts
+			(xy 52.07 64.77) (xy 46.99 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "593e23d5-a282-53fe-9a17-bc7934e3343c")
+	)
+	(wire
+		(pts
+			(xy 233.68 124.46) (xy 233.68 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c81c8fa-6d79-52b3-95ec-04b2fcf9abbf")
+	)
+	(wire
+		(pts
+			(xy 49.53 149.86) (xy 45.72 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f229880-351d-50e0-ad2c-d245484508d9")
+	)
+	(wire
+		(pts
+			(xy 171.45 41.91) (xy 167.64 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "612c29af-0762-5815-999c-51ad0d4af11a")
+	)
+	(wire
+		(pts
+			(xy 90.17 72.39) (xy 95.25 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62b9e7e9-0589-5d32-b1be-1274f9c88553")
+	)
+	(wire
+		(pts
+			(xy 46.99 60.96) (xy 43.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ccb89e8-cbec-5762-ae4c-6a0e4aa41904")
+	)
+	(wire
+		(pts
+			(xy 125.73 149.86) (xy 121.92 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fb81289-4ff8-57f6-8f5b-ac17fad80e45")
+	)
+	(wire
+		(pts
+			(xy 125.73 127) (xy 125.73 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70822e9a-afc9-5bd2-bf07-a0b1c315c6db")
+	)
+	(wire
+		(pts
+			(xy 52.07 45.72) (xy 46.99 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7108a00b-248e-540c-828e-341d4aa66ce2")
+	)
+	(wire
+		(pts
+			(xy 260.35 76.2) (xy 256.54 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "742e0291-a852-5f1c-8c1c-1301cbf92e69")
+	)
+	(wire
+		(pts
+			(xy 217.17 91.44) (xy 213.36 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "743a820a-4ccf-57bf-b290-663117836744")
+	)
+	(wire
+		(pts
+			(xy 49.53 165.1) (xy 45.72 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75d6b58a-1dfd-5e59-998e-c9236ecdfdb6")
+	)
+	(wire
+		(pts
+			(xy 184.15 135.89) (xy 180.34 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f23ed03-6ea2-5205-9221-18d1fe368920")
+	)
+	(wire
+		(pts
+			(xy 167.64 74.93) (xy 171.45 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83a6dde6-60a5-5429-ac13-3c3704f46f1a")
+	)
+	(wire
+		(pts
+			(xy 171.45 86.36) (xy 171.45 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86f53488-3b42-5e60-88ea-0d9b95e9b243")
+	)
+	(wire
+		(pts
+			(xy 83.82 165.1) (xy 80.01 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87e10b9f-f1c3-5d88-951d-44f141f74e22")
+	)
+	(wire
+		(pts
+			(xy 52.07 49.53) (xy 46.99 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a0ba754-eee9-5841-b99c-c8f5e2eec177")
+	)
+	(wire
+		(pts
+			(xy 184.15 120.65) (xy 180.34 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a3a85a5-0548-5b37-b207-2e35d6a02267")
+	)
+	(wire
+		(pts
+			(xy 260.35 80.01) (xy 260.35 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8abc33c0-69bc-5085-9bc7-f78700c1b33b")
+	)
+	(wire
+		(pts
+			(xy 52.07 60.96) (xy 46.99 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d3de537-49c1-5202-8a53-13aae32f945e")
+	)
+	(wire
+		(pts
+			(xy 83.82 161.29) (xy 83.82 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "914db529-785a-589a-b513-1411a739bb31")
+	)
+	(wire
+		(pts
+			(xy 171.45 74.93) (xy 171.45 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93953595-63e5-593e-a67e-fa40e711bb22")
+	)
+	(wire
+		(pts
+			(xy 49.53 96.52) (xy 49.53 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "965393b0-096c-5965-be4f-dd35650ca373")
+	)
+	(wire
+		(pts
+			(xy 171.45 57.15) (xy 167.64 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9715df8a-b9a1-57d4-a4aa-315ae6167d21")
+	)
+	(wire
+		(pts
+			(xy 233.68 161.29) (xy 229.87 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98846341-7162-5541-8f2a-4886b4dbd047")
+	)
+	(wire
+		(pts
+			(xy 219.71 53.34) (xy 219.71 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bbd8305-4802-5efe-87b6-076100246dbb")
+	)
+	(wire
+		(pts
+			(xy 46.99 64.77) (xy 46.99 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ffcf546-b769-5503-9001-544cb73c8c3a")
+	)
+	(wire
+		(pts
+			(xy 260.35 87.63) (xy 260.35 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a02b8ab9-78fc-58da-96f7-c35b8cbccb34")
+	)
+	(wire
+		(pts
+			(xy 49.53 161.29) (xy 49.53 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2c62486-ff76-557a-b036-988857271123")
+	)
+	(wire
+		(pts
+			(xy 171.45 88.9) (xy 163.83 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a348e43b-0e6f-5e2a-a3d2-5a79b4ddf063")
+	)
+	(wire
+		(pts
+			(xy 260.35 91.44) (xy 256.54 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3e625e8-8342-50d1-a1f5-a448d8f3b469")
+	)
+	(wire
+		(pts
+			(xy 171.45 45.72) (xy 171.45 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a992d769-7387-5382-aeee-a165919a2977")
+	)
+	(wire
+		(pts
+			(xy 128.27 90.17) (xy 124.46 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afcc194e-0306-57b2-82a3-419f6fb58c86")
+	)
+	(wire
+		(pts
+			(xy 87.63 137.16) (xy 92.71 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b058a7c0-aa6d-5611-bfa5-948f904fc181")
+	)
+	(wire
+		(pts
+			(xy 233.68 135.89) (xy 229.87 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b416ce97-10d2-5b51-9b3c-adda6a47671a")
+	)
+	(wire
+		(pts
+			(xy 271.78 120.65) (xy 267.97 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4ec6e90-7d64-57bd-91d8-4ded6b9e6e99")
+	)
+	(wire
+		(pts
+			(xy 219.71 45.72) (xy 219.71 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbacbce3-22a3-5896-abca-e9a438c95133")
+	)
+	(wire
+		(pts
+			(xy 184.15 157.48) (xy 184.15 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcadad2a-645c-5306-a83e-30a3b8b26da4")
+	)
+	(wire
+		(pts
+			(xy 184.15 149.86) (xy 184.15 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bebcb28f-89ce-5819-9d00-4c79c308315c")
+	)
+	(wire
+		(pts
+			(xy 52.07 68.58) (xy 46.99 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf10dc13-40ca-5ba4-ae98-753050ace177")
+	)
+	(polyline
+		(pts
+			(xy 17.78 27.94) (xy 279.4 27.94)
+		)
+		(stroke
+			(width 0.25)
+			(type default)
+			(color 45 85 102 1)
+		)
+		(uuid "bfa92b2d-8be9-5571-95b9-94b8b94305a2")
+	)
+	(wire
+		(pts
+			(xy 46.99 60.96) (xy 46.99 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfc7c073-f993-5c37-a9fa-aa004c8a9018")
+	)
+	(wire
+		(pts
+			(xy 217.17 76.2) (xy 213.36 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c04569f2-840e-569d-92e5-e3d3c896eaa9")
+	)
+	(wire
+		(pts
+			(xy 83.82 149.86) (xy 80.01 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c35c04d5-9ca6-543b-b54d-4304d5d335d6")
+	)
+	(wire
+		(pts
+			(xy 128.27 74.93) (xy 124.46 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4bf1cd2-466d-5e40-8d88-c424f24cbe8a")
+	)
+	(wire
+		(pts
+			(xy 99.06 45.72) (xy 99.06 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c781e2ff-eb96-57d1-90b7-bfaed160b40b")
+	)
+	(wire
+		(pts
+			(xy 265.43 45.72) (xy 265.43 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9094cb8-ffd5-5ed2-9c42-7a8cd77a38f9")
+	)
+	(wire
+		(pts
+			(xy 90.17 49.53) (xy 99.06 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0f9a271-199e-521e-9d51-f4d7438f5f04")
+	)
+	(wire
+		(pts
+			(xy 233.68 157.48) (xy 233.68 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d19feccc-1c2c-55c6-a805-55166cd691f7")
+	)
+	(wire
+		(pts
+			(xy 49.53 99.06) (xy 53.34 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d405b7b5-2fa4-55a3-9db9-1c16f6247c55")
+	)
+	(wire
+		(pts
+			(xy 233.68 120.65) (xy 229.87 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6e2fdc4-fbf5-5808-a938-ff83342d99e4")
+	)
+	(wire
+		(pts
+			(xy 57.15 129.54) (xy 52.07 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da24ba93-6712-5b7f-b49b-986e61135fe4")
+	)
+	(wire
+		(pts
+			(xy 46.99 45.72) (xy 43.18 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de58cd4c-bec8-5d69-997a-16c3763a1f62")
+	)
+	(wire
+		(pts
+			(xy 52.07 53.34) (xy 46.99 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df344b8f-74d7-54ae-b58e-47557fbe1ff8")
+	)
+	(wire
+		(pts
+			(xy 265.43 53.34) (xy 265.43 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3a50f33-1208-5eef-8898-2a4a898747a0")
+	)
+	(wire
+		(pts
+			(xy 171.45 100.33) (xy 167.64 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5d8c0e9-d33d-5579-9b95-22ec473a5f04")
+	)
+	(wire
+		(pts
+			(xy 83.82 153.67) (xy 83.82 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e689478e-62ee-5f47-b1d9-05f4c78b9292")
+	)
+	(wire
+		(pts
+			(xy 125.73 123.19) (xy 121.92 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6b3a447-076f-596a-8231-5fc2e3dfdf65")
+	)
+	(wire
+		(pts
+			(xy 100.33 96.52) (xy 100.33 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecbf5c17-ed0a-5bed-bfee-7b6b04efbd79")
+	)
+	(wire
+		(pts
+			(xy 219.71 41.91) (xy 215.9 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edb5862c-d5bf-5d83-8cb6-7258103c20f2")
+	)
+	(wire
+		(pts
+			(xy 184.15 132.08) (xy 184.15 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee796c59-2ecc-5094-8b5f-7a035f7950b0")
+	)
+	(wire
+		(pts
+			(xy 87.63 129.54) (xy 92.71 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee9aa97c-29fd-5c48-988c-509127b72c22")
+	)
+	(wire
+		(pts
+			(xy 128.27 86.36) (xy 128.27 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "effcd25e-2a87-5f82-80a6-475d1cbd0650")
+	)
+	(wire
+		(pts
+			(xy 128.27 78.74) (xy 128.27 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f04c48c4-87ff-5095-98ad-97531d5e7a6a")
+	)
+	(wire
+		(pts
+			(xy 171.45 53.34) (xy 171.45 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4026f5c-96fc-5f01-b1a6-72897e77e1d9")
+	)
+	(wire
+		(pts
+			(xy 46.99 45.72) (xy 46.99 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f570a4d8-16bb-50bc-8fc8-0375b5cb00cb")
+	)
+	(wire
+		(pts
+			(xy 184.15 124.46) (xy 184.15 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fca74d06-cf7f-5ba3-8040-cd6cb1309842")
+	)
+	(wire
+		(pts
+			(xy 171.45 88.9) (xy 171.45 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdd820f7-88f1-5100-938c-3a31f341f581")
+	)
+	(wire
+		(pts
+			(xy 125.73 138.43) (xy 121.92 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff2dc9fb-e505-5356-a950-308efd9eb752")
+	)
+	(label "XO_OUT"
+		(at 92.71 129.54 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "4515b1a7-29e2-56b0-96f1-f7f9df48cf3f")
+	)
+	(label "LDO_FB"
+		(at 95.25 57.15 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "627a753e-8e4c-52d9-a444-beb53f187c1e")
+	)
+	(label "XO_OUT"
+		(at 121.92 123.19 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right bottom)
+		)
+		(uuid "7cc2d256-7310-59a5-a2d0-8da9e9eafd1a")
+	)
+	(label "LDO_FB"
+		(at 163.83 88.9 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right bottom)
+		)
+		(uuid "c65ce650-8ece-5ec0-be0b-7ac8f644d629")
+	)
+	(label "NR_SS"
+		(at 261.62 41.91 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right bottom)
+		)
+		(uuid "e68630f2-0102-5adf-a2f2-8be97eead676")
+	)
+	(label "NR_SS"
+		(at 95.25 64.77 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4aad17e-a724-5864-b399-a6bbb2469187")
+	)
+	(global_label "AVDD_2V9"
+		(shape passive)
+		(at 215.9 41.91 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "01469e25-1bed-56d2-bfd4-65b1238591ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.9 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_AV_EN"
+		(shape passive)
+		(at 124.46 74.93 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "038d1d5b-e7d8-5d5d-a583-7e7d44075ee3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_1V8"
+		(shape passive)
+		(at 52.07 129.54 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "053f5785-b7d6-582f-96fc-e3a61e2e5faf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.07 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 267.97 135.89 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "0d80e6d3-5c15-5f01-a257-6bf869505869")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 267.97 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_SCL"
+		(shape passive)
+		(at 180.34 135.89 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "0ddd3f49-d6b5-5d5d-8e43-4ad679862ec9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.34 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_XVS"
+		(shape passive)
+		(at 180.34 161.29 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "194798fe-86cd-5854-a65b-6d9241b39ef3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.34 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_XCLR"
+		(shape passive)
+		(at 267.97 120.65 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "2ea23d57-5998-5414-bbc2-2bc14b85cd81")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 267.97 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_1V8"
+		(shape passive)
+		(at 229.87 146.05 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "344bf45d-c68c-5c52-b0db-a1d1d88a919c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SENSOR_INCK"
+		(shape passive)
+		(at 121.92 138.43 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "347f8d04-cb59-5809-9bb0-70e6550334a4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.92 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SENSOR_INCK"
+		(shape passive)
+		(at 121.92 149.86 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "3659f5fd-d147-5b60-b37e-5bd2fae7f9ab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.92 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 92.71 137.16 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "3f69f141-eab1-507a-9d1d-3587706f34b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 92.71 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_3V3"
+		(shape passive)
+		(at 167.64 41.91 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "4d0baa5e-d2f0-57fe-8522-5ce7bd664b9f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AVDD_2V9"
+		(shape passive)
+		(at 167.64 74.93 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "6b4919bf-7f39-5a4b-a3b6-54002a1acd59")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 80.01 165.1 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "716e5a92-6dbe-5ba4-875b-383c1219bb5a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 80.01 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_AVDD_PG"
+		(shape passive)
+		(at 256.54 91.44 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "75b72cef-c312-5d79-96ee-db382c4894dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.54 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 43.18 60.96 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "78888359-914d-5df2-befe-d71e3e1fe681")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AVDD_2V9"
+		(shape passive)
+		(at 213.36 76.2 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "813ed989-f79d-5b11-84b7-e80b1ea40107")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 213.36 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_1V8"
+		(shape passive)
+		(at 229.87 120.65 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "8cd506d3-1480-54c6-a1fb-8646568c2d82")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_1V2"
+		(shape passive)
+		(at 53.34 99.06 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "8ec317db-0d21-5ef7-bb0a-a33ee60a0630")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.34 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_CLK_EN"
+		(shape passive)
+		(at 52.07 137.16 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "8f831ee0-2cf8-5428-a0b6-b28f429709c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.07 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 167.64 57.15 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "95293f42-dbe8-5832-877d-4d795fc84ab1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_CLK_EN"
+		(shape passive)
+		(at 80.01 149.86 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "9930e447-291c-56ab-bbe8-632aa4025405")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 80.01 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_1V8"
+		(shape passive)
+		(at 256.54 76.2 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "9bbb5292-ced4-5f81-afce-11e354f33a94")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.54 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AVDD_2V9"
+		(shape passive)
+		(at 102.87 45.72 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "a99a440c-b7c2-5d49-943f-8c5f3b87ffc3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 102.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_SDA"
+		(shape passive)
+		(at 229.87 135.89 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "b3533a22-a5a8-509d-baa1-5f58ae2d6dbe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 124.46 90.17 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "b48e4ffc-12b8-5d2b-93f4-e96c48e6ebc2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 45.72 165.1 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "b4dbe3f3-aa71-5782-b80e-88b733a82073")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AVDD_2V9"
+		(shape passive)
+		(at 27.94 99.06 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "b6ca2094-ec8a-53e7-a7c6-a38aff9f85ab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 27.94 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SENSOR_XHS"
+		(shape passive)
+		(at 229.87 161.29 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "bba6f4ae-2083-53b1-8507-199464c808be")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_1V8"
+		(shape passive)
+		(at 45.72 149.86 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "c3a7b728-2574-5e41-824c-f87827f322f5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SENSOR_INCK"
+		(shape passive)
+		(at 104.14 99.06 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "c4908494-703b-5649-8399-6918d943977c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 104.14 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 121.92 165.1 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "c9e3cc77-0013-5e1f-b9f9-6d94a2fe5fc4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.92 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_1V8"
+		(shape passive)
+		(at 77.47 99.06 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "ca3c4b44-2a5e-5c5c-9203-ed27971aa68d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.47 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_1V8"
+		(shape passive)
+		(at 180.34 120.65 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "e33b0635-b80a-573b-9292-d353880f3541")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.34 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_AVDD_PG"
+		(shape passive)
+		(at 95.25 72.39 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "e640e303-5d21-556b-9542-c0e7542faba5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.25 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 215.9 57.15 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "eaa028d9-d651-5794-8682-684998f9bc46")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.9 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 261.62 57.15 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "ec44d2ac-671a-524e-aaf7-19547b52a083")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 261.62 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_3V3"
+		(shape passive)
+		(at 43.18 45.72 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "ee350b92-4b0d-5e42-a087-b63b17b44eb3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 213.36 91.44 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "fc8869d6-be9a-5ba5-8384-002e46d32b08")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 213.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_1V8"
+		(shape passive)
+		(at 180.34 146.05 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "fe6ffbbe-99b3-59a8-bfff-6afba9f16125")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.34 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_AV_EN"
+		(shape passive)
+		(at 46.99 53.34 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "fe7348ac-9150-5f1c-9b3a-625efb496cd0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 46.99 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 167.64 100.33 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "feed55fb-3acf-50e2-9442-57bd9612bbff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 184.15 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "046b04ef-1d7f-5f4b-888d-8533fa5f9e40")
+		(property "Reference" "R7"
+			(at 187.325 126.619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 187.325 129.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 184.15 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72d7c7e6-2abb-56d3-8551-f7e29eed0029")
+		)
+		(pin "2"
+			(uuid "78d70593-a091-5ea1-b5f4-3a56426db2ec")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Capacitor")
+		(at 219.71 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0961246e-556c-566c-8009-2672a34ade40")
+		(property "Reference" "C2"
+			(at 222.885 47.879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 222.885 51.054 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised MLCC, top pin 1"
+			(at 219.71 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a14c48b7-7ce4-5f33-a44e-a5d6ac964d9c")
+		)
+		(pin "2"
+			(uuid "eff4fb50-18a0-552d-9166-3dd29d182a07")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 125.73 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "10bbeb80-06f5-538d-ae35-b8912c612de6")
+		(property "Reference" "R6"
+			(at 128.905 155.829 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 128.905 159.004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 125.73 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c9931ef-8d33-5a88-8939-950e7041cd57")
+		)
+		(pin "2"
+			(uuid "49c8b225-a6f5-5741-8274-dbb7039e5c97")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Capacitor")
+		(at 265.43 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a268109-f413-5ba1-b05a-c59adaf72a10")
+		(property "Reference" "C3"
+			(at 268.605 47.879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 268.605 51.054 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 265.43 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised MLCC, top pin 1"
+			(at 265.43 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83d9d18f-4560-5110-a4fd-0518ba56bf8d")
+		)
+		(pin "2"
+			(uuid "e27c1edd-496b-58f9-8797-733ba1a55a39")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Test_point")
+		(at 73.66 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "43427616-b0d7-573f-855a-04999497fd27")
+		(property "Reference" "TP3"
+			(at 76.2 93.599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CAM_1V8"
+			(at 73.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Low-speed probe land"
+			(at 73.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8224042-0972-52ef-a435-67f55d6c6be1")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Test_point")
+		(at 24.13 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "44e22d06-b6d8-59e1-90e5-8db8cd3933af")
+		(property "Reference" "TP1"
+			(at 26.67 93.599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AVDD_2V9"
+			(at 24.13 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Low-speed probe land"
+			(at 24.13 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04ea5201-89f5-56d3-b2c0-399db33227a1")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:TPS7A9001DSKR")
+		(at 71.12 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f52ccb0-b550-543b-95c6-214cbbf6d457")
+		(property "Reference" "U2"
+			(at 71.12 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Value" "TPS7A9001DSKR"
+			(at 71.12 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a90.pdf"
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "TI low-noise 500 mA adjustable LDO with grounded exposed pad 11"
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "b8d002ec-2832-5640-8d1c-d41621367e49")
+		)
+		(pin "10"
+			(uuid "5b65af30-b6c8-5167-9d68-34ba9382fbc8")
+		)
+		(pin "7"
+			(uuid "2cbae19d-8e4c-549c-a396-7f8c1dd945a6")
+		)
+		(pin "6"
+			(uuid "cc2be9ec-461a-596f-a589-b235a744dccc")
+		)
+		(pin "4"
+			(uuid "6517d1fc-98a4-5ea2-9d5a-9fa355a39e9e")
+		)
+		(pin "11"
+			(uuid "e6935800-22b4-56cb-a262-569750c294f4")
+		)
+		(pin "1"
+			(uuid "5e475849-219a-51c6-b9a5-c853d24366be")
+		)
+		(pin "2"
+			(uuid "acabb2e1-5b2d-507a-aaf4-6da8907fdbec")
+		)
+		(pin "3"
+			(uuid "2e97276f-4d75-5a43-8ce3-33288207d6a6")
+		)
+		(pin "8"
+			(uuid "edf511bc-0c71-5b76-b018-025824e2744a")
+		)
+		(pin "5"
+			(uuid "195764d9-a738-5941-b042-e3a8f7ad81d3")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 83.82 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6005e775-e9f8-5e55-b5c0-c22a5cfa53bf")
+		(property "Reference" "R5"
+			(at 86.995 155.829 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 86.995 159.004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 83.82 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68ea55bd-67e2-5517-abeb-dc36f5238382")
+		)
+		(pin "2"
+			(uuid "74f2f07e-b8ee-5843-b92f-6b2bc83348cf")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Test_point")
+		(at 49.53 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6fb4b436-f18a-5eb8-bac2-55a482a62ffa")
+		(property "Reference" "TP2"
+			(at 52.07 93.599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CAM_1V2"
+			(at 49.53 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Low-speed probe land"
+			(at 49.53 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ddca15a4-73b9-5b81-ba26-015211360837")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Capacitor")
+		(at 49.53 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7307a4d6-eee7-5167-9f2e-b1264686b910")
+		(property "Reference" "C4"
+			(at 52.705 155.829 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 52.705 159.004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised MLCC, top pin 1"
+			(at 49.53 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f74454b4-3f88-5038-82b0-70c14a021569")
+		)
+		(pin "2"
+			(uuid "d5b26556-c809-5274-a262-d0ec618346af")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 171.45 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d412120-bbc0-5d64-bb61-e078dda1c207")
+		(property "Reference" "R1"
+			(at 174.625 80.899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "13.7k 0.1%"
+			(at 174.625 84.074 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b061846f-9212-5b42-9ad8-53cb6f570bdb")
+		)
+		(pin "2"
+			(uuid "96d6a959-27e1-5f38-89da-f7bdd3474b1f")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 233.68 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ef252a7-7bf5-5ef8-beee-8782a03b8983")
+		(property "Reference" "R10"
+			(at 236.855 152.019 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 236.855 155.194 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 233.68 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e05a253-c9c4-57f9-aeb2-7de30be5b510")
+		)
+		(pin "2"
+			(uuid "c15d389c-c8c5-52d8-b59e-132ae42cf6e6")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 260.35 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a3acf51-2515-53a9-a68b-cac5d2d0933e")
+		(property "Reference" "R3"
+			(at 263.525 82.169 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 263.525 85.344 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 260.35 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 260.35 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1a14491-4806-59f0-9407-a654ce7e1803")
+		)
+		(pin "2"
+			(uuid "f106b8e2-0075-52e1-bb72-522dfd37e9ae")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 271.78 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f539ab7-626b-55b2-ac18-4eb7213ef121")
+		(property "Reference" "R11"
+			(at 274.955 126.619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 274.955 129.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 271.78 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3cf3a4c2-9500-55d1-931c-af7a6176dd99")
+		)
+		(pin "2"
+			(uuid "8e3f8934-da91-59b5-b819-aa3a89363faa")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 233.68 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac75faeb-c37c-5877-84d0-cb69401eaa5a")
+		(property "Reference" "R8"
+			(at 236.855 126.619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 236.855 129.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 233.68 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e980816d-256f-5161-bb7d-42e99bde3b01")
+		)
+		(pin "2"
+			(uuid "f86d3dc3-bd83-5c25-b50f-90c153d8b961")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 217.17 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be10e5ab-0c12-5cef-9a50-6b8955370b7e")
+		(property "Reference" "R12"
+			(at 220.345 82.169 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "549R 1%"
+			(at 220.345 85.344 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.17 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 217.17 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ac89f49-7abf-58d2-9946-487f0dd96bde")
+		)
+		(pin "2"
+			(uuid "e2e6f37d-ab28-5036-81cf-2bce65c4de97")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:ECS-2520S18-240-FN-TR")
+		(at 72.39 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c396d176-0485-58ad-8c8b-f61dfd5711f7")
+		(property "Reference" "Y1"
+			(at 72.39 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Value" "ECS-2520S18-240-FN-TR"
+			(at 72.39 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" "https://ecsxtal.com/products/oscillators/surface-mount-oscillators/ecs-2520s/"
+			(at 72.39 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "ECS 1.8 V 24 MHz HCMOS oscillator, enable high, disabled output high impedance"
+			(at 72.39 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "23eedaa6-218f-5e7c-b3fa-aa7bddd16039")
+		)
+		(pin "1"
+			(uuid "964b679e-6611-5f0a-8f79-8904b7071a6d")
+		)
+		(pin "3"
+			(uuid "f660a965-eb32-590a-9dcb-2055be0362ee")
+		)
+		(pin "2"
+			(uuid "18a1c89e-efe5-506a-92e5-dc3e1a80a968")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "Y1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 184.15 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d466fdda-fdd6-501b-bf5e-b661d61d567e")
+		(property "Reference" "R9"
+			(at 187.325 152.019 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 187.325 155.194 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 184.15 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dbe192c9-5673-56cc-91ab-ebd72b37178f")
+		)
+		(pin "2"
+			(uuid "04199933-5295-5d01-9bd4-5784ff7a15c2")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 171.45 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6cdc541-d502-5a0f-980b-6be61fd6e5ef")
+		(property "Reference" "R2"
+			(at 174.625 92.329 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.23k 0.1%"
+			(at 174.625 95.504 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 171.45 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a859460-3c29-5f4b-8293-cf3d0edacb22")
+		)
+		(pin "2"
+			(uuid "36e8e5a2-41ad-59be-8523-b67accd1b9c3")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 125.73 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da21b1a1-74da-5cfc-ba38-a2e29012b7b6")
+		(property "Reference" "R4"
+			(at 128.905 129.159 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "33R"
+			(at 128.905 132.334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 125.73 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e747f6fe-2b55-538c-abbb-f09d456dbceb")
+		)
+		(pin "2"
+			(uuid "036e6dc2-85b7-56c0-bc25-d5fed4d89c1f")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Test_point")
+		(at 100.33 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e55e472c-dfa8-5aed-badc-e0194a1c7a8a")
+		(property "Reference" "TP4"
+			(at 102.87 93.599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SENSOR_INCK"
+			(at 100.33 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Low-speed probe land"
+			(at 100.33 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28b9a9c2-8949-5198-a0b8-9e965621629e")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Resistor")
+		(at 128.27 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe309af5-b70d-5e93-b843-e515cf824e2c")
+		(property "Reference" "R13"
+			(at 131.445 80.899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 131.445 84.074 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised resistor, top pin 1"
+			(at 128.27 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4598326e-345c-5f86-8e06-c854648730b7")
+		)
+		(pin "2"
+			(uuid "ff485fc4-e0e8-545c-afb3-bd441e2812d3")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EIDOS:Capacitor")
+		(at 171.45 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "feab24e6-aa70-5ff2-b7fe-52eabb7be00a")
+		(property "Reference" "C1"
+			(at 174.625 47.879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 174.625 51.054 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Description" "Non-polarised MLCC, top pin 1"
+			(at 171.45 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0e8ed2c-123b-52b8-985e-9299dac261b0")
+		)
+		(pin "2"
+			(uuid "d43c085e-aa06-5dc2-8e54-4e1c5dea0468")
+		)
+		(instances
+			(project "sensor-a"
+				(path "/5615b8a9-a5ab-50ad-8878-432fca99e98d/1dce0f26-c189-5cfb-b400-97abd36a40fa"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

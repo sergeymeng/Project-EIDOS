@@ -1,14 +1,16 @@
 # Project EIDOS　Phase 0 资料收集报告
 
+2026-12-04。用户提供了来自索尼人员的五份器件资料。E17Y03 直接覆盖 IMX283EQJ-C，其第 1 页将用途限定于消费数码相机和摄像机。共用支持包第 23 页给出全像高处 CQJ 3.0°、EQJ 29.5° 的目标主光线角。三份寄存器工作簿明确对应两型文号，足以按确定的读出配置编制电脑验证用例。可先用同一 MODE0 的 5472 × 3648 RAW12 做取景、放大、单张 DNG 和恢复，再单测切换模式的一帧无效期。当前证据为器件文档、工作簿与时序复算，仿真和样机验证仍待实施。[器件档案](01-sensors/IMX283/EQJ-C/SENSOR_DOSSIER.md) · [原件索引](01-sensors/IMX283/EQJ-C/SENSOR_SOURCE_INDEX.md)
+
 2026-12-04　首批原始资料与设计可行性核查
 
 ## 第一版立项决定（2026-12-04）
 
-本节保留该次立项记录。最新选型状态见[整机决定](../README.md)，子系统对接见[工程分工](../engineering/README.md)。机械 M43 是首组剖面参考；卡口选型仍开放。
+本次暂定 IMX283，卡口开放比较。传感器、制造、采集及卡口的分轮证据见 [IMX283 专题](01-sensors/IMX283/README.md)。此前的四套 CMOS 资料与当时的四份研究文档已[分型号归档](archive/2026-12-04-pre-IMX283/README.md)。最新兼容范围见[整机决定](../README.md)，子系统对接见[工程分工](../engineering/README.md)。
 
 EIDOS V1 定位为可换手动镜头的开源便携街拍相机。首选配置为 Sony IMX283CQJ-C 彩色一英寸传感器，按带封装的独立器件采购，自行设计传感器电路和 PCB，并围绕镜头、卡口、电池和屏幕布置整机。整机体积以装上参考镜头后的厚度、重量和携带体验评估。复刻者应能按公开文件订购已贴好传感器的板，再完成机械装配与校准。
 
-第一版以纯机械 M43 卡口和约 10–12 mm 的手动镜头作为结构设计基线。主控、单板或分板、最终外形尺寸留待整机剖面、功耗和散热评估。第一块验证板的验收点是上电时序正确、能读取传感器标识、能连续采集完整 RAW 帧并用实拍确认曝光控制有效。
+第一版以约 10–12 mm 的全手动镜头作为街拍参考，比较 C/CS、M43、其他无反卡口及有合适镜头的小型螺纹座。主控、单板或分板、最终外形尺寸留待整机剖面、功耗和散热评估。第一块验证板的验收点是上电时序正确、能核对封装料号及复位默认值（公开驱动读取 0x3000，不能凭该值鉴别 CQJ/EQJ）、能连续采集完整 RAW 帧并用实拍确认曝光控制有效。
 
 IMX283 使用 118 引脚 LGA，推荐静态记录尺寸为 5472 × 3648，支持四通道 MIPI CSI-2。原理图可参考 OneInchEye，寄存器与上电流程可对照 Linux 驱动。采购仍需核实样片价格、交期和可重复的小批量贴装路径。[索尼规格书](https://www.sony-semicon.com/files/62/pdf/p-13_IMX283CQJ_Flyer.pdf) · [OneInchEye 硬件](https://github.com/will127534/OneInchEye) · [Linux IMX283 驱动](https://github.com/torvalds/linux/blob/master/drivers/media/i2c/imx283.c) · [RESTAR FRAMOS 器件目录](https://www.restarframos.com/amer-en/product/image-sensors-and-vision-components/image-sensors/sony-imx283cqj-c/)
 

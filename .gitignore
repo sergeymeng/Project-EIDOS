@@ -24,3 +24,7 @@
 
 __pycache__/
 *.pyc
+
+# KiCad user settings and locks from open editors
+*.kicad_prl
+~*.lck
