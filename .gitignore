@@ -1,0 +1,26 @@
+# Local evidence. Authored research notes and manifests remain visible.
+/research/**/sources/
+/research/**/upstream/
+/research/**/*.pdf
+/research/**/*.html
+/research/**/*.raw
+/research/**/*.dng
+/research/**/*.zip
+/research/01-sensors/imx477.c
+/research/archive/**/imx477.c
+
+# Pinned upstream working copies; provenance is in research/SOURCE_INDEX.md.
+/research/02-interfaces/mpf100-qcxp-kit-slvs-cxp/
+/research/03-compute/polarfire-soc-linux-examples/
+/research/03-compute/polarfire-som/
+# This catalogue stores each external project as an immediate subdirectory.
+/research/04-projects/*/
+/research/07-imaging/libcamera/
+/research/07-imaging/LibRaw/
+/research/07-imaging/rpicam-apps/
+/research/08-simulation/cocotbext-axi/
+/research/08-simulation/emva1288/
+/research/08-simulation/HotSpot/
+
+__pycache__/
+*.pyc
